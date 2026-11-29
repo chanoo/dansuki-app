@@ -34,7 +34,7 @@
 - [x] 영작할 때 떠오르지 않는 단어 — 뜻 → 영어 방향 연습을 문장 쓰기로 잇기(Webb 2009 범위 안에서) [카테고리 memorize] → /blog/words-not-coming-when-writing/
 - [x] 영어 문장 속 주어 · 동사 찾기 — 긴 주어 뒤 동사가 어디서 시작하는지 짚는 연습(문법 용어 최소화, /blog/words-known-but-reading-hard/와 겹치지 않게 주어 · 동사 찾기만) [카테고리 basics] → /blog/find-subject-and-verb/
 - [x] 쉬운 이야기로 영어 읽기 시작하기 — 아는 단어로 대부분 읽히는 글 고르기, 하루 한 문단(작품 이름으로, 과장 금지) [카테고리 basics] → /blog/start-reading-easy-stories/
-- [ ] 밀린 영단어 복습 정리하는 법 — 며칠 쉬고 돌아왔을 때 새 단어를 멈추고 하루 양만큼 나눠 정리하기(자책 덜기, /blog/high-school-words-per-day/#backlog를 넘어 실제 정리 예시 위주) [카테고리 daily]
+- [x] 밀린 영단어 복습 정리하는 법 — 며칠 쉬고 돌아왔을 때 새 단어를 멈추고 하루 양만큼 나눠 정리하기(자책 덜기, /blog/high-school-words-per-day/#backlog를 넘어 실제 정리 예시 위주) [카테고리 daily] → /blog/catch-up-overdue-word-review/
 - [ ] 내 하루 공부량 재는 법 — 사흘 동안 떠올리기 방식으로 몇 개를 하는지 세어 보고 새 단어 수를 거꾸로 정하기(시간 · 개수 숫자 지어내지 않기) [카테고리 daily]
 - [x] 늦게 떠오르는 단어, 외운 걸까 — 맞혔지만 한참 걸린 단어를 어떻게 다룰지(Perfetti 2007 범위 안에서, /blog/forgot-english-words-next-day/와 겹치지 않게 속도 확인 연습 위주) [카테고리 memorize] → /blog/slow-to-recall-english-words/ 에 합쳐 다룸(○△× 표시 · 속도 확인)
 - [ ] 망각 곡선 숫자, 그대로 믿어도 될까 — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
@@ -64,3 +64,5 @@
 - [ ] that · who 뒤 작은 문장 묶어 읽기 — 명사 뒤에 붙는 설명 문장을 한 덩어리로 보는 연습(문법 용어 최소화, /blog/find-subject-and-verb/와 겹치지 않게 꾸미는 문장 예문 위주) [카테고리 basics]
 - [ ] 이야기 다시 읽기 — 한 번 읽은 이야기를 며칠 뒤 다시 펴서 덜 멈추는지 확인하는 법(Perfetti 2007 범위 안에서, /blog/start-reading-easy-stories/와 겹치지 않게 다시 읽기 기록 위주) [카테고리 basics]
 - [ ] 아이와 같은 이야기 함께 읽기 — 학부모가 줄거리를 묻는 대화로 읽기를 이어 주는 법(시험처럼 만들지 않기, 강요 금지) [카테고리 parents]
+- [ ] 아이가 단어 공부를 며칠 쉬었을 때 부모가 할 말 · 하지 않을 말 — 밀린 양을 함께 세고 나누는 대화(탓하지 않기, /blog/catch-up-overdue-word-review/와 겹치지 않게 대화 예시 위주, 강요 금지) [카테고리 parents]
+- [ ] 방학 · 여행 전에 단어 공부 미리 정리하기 — 쉬기 전 복습 위주로 바꾸고 새 단어를 줄여 두는 법(시험일 압박 없이, 사이트 출처 범위 안에서) [카테고리 daily]
