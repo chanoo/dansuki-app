@@ -39,6 +39,7 @@
 
 - [단숙이 블로그](https://dansuki.com/blog/) · RSS https://dansuki.com/blog/rss.xml
 <!-- blog:start (tool/register_articles.py가 다시 씀) -->
+- [영단어 하루 공부량 재는 법 · 3일 세고 새 단어 정하기](https://dansuki.com/blog/measure-daily-word-study-amount/): 영단어 하루 몇 개가 나에게 맞을까요? 평소 시간에 뜻을 가리고 떠올린 단어를 3일 동안 세어 하루 합계를 재고, 거기서 거꾸로 새 단어 수를 정하는 순서와 기록표를 정리했어요.
 - [밀린 영단어 복습 정리 · 며칠 쉬고 돌아왔을 때](https://dansuki.com/blog/catch-up-overdue-word-review/): 며칠 쉬고 돌아와 영단어 복습이 수백 개 밀렸다면 어떻게 할까요? 밀린 양 세기, 하루 합계만큼 나누는 예시 표, 오래된 날짜부터 보는 순서, 새 단어를 다시 시작하는 때를 정리했어요.
 - [쉬운 영어 이야기 읽기 시작 · 아는 단어로 고르기](https://dansuki.com/blog/start-reading-easy-stories/): 영어 읽기를 처음 시작한다면 아는 단어로 대부분 읽히는 쉬운 이야기부터 골라 보세요. 첫 쪽으로 난이도 가늠하기, 하루 한 문단 읽는 순서, 모르는 단어 다루는 법을 정리했어요.
 - [영어 문장 주어 동사 찾기 · 긴 주어 끝나는 자리](https://dansuki.com/blog/find-subject-and-verb/): 영어 문장에서 주어와 동사가 어디인지 헷갈린다면 동사를 먼저 찾아보세요. 긴 주어가 끝나는 자리를 알려 주는 신호와 하루 세 문장 연습법을 예문으로 정리했어요.
