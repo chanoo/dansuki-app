@@ -71,4 +71,3 @@
 - [ ] 뒤에 오는 말로 뜻 고르기 — look · run · keep처럼 뒤에 붙는 단어(at · for · into)에 따라 뜻이 갈리는 기본 동사, 이야기 속 문장으로 비교(뜻 나열 금지, /blog/english-word-meaning-by-position/와 겹치지 않게 뒤 단어 위주) [카테고리 basics]
 - [ ] 단어 페이지 예문으로 혼자 퀴즈 만들기 — 이야기 속 문장에서 단어를 가리고 뜻 · 자리를 떠올리는 순서(사이트 출처 범위 안에서) [카테고리 memorize]
 - [ ] take · put 숙어 짝 장면으로 나누기 — put on · put off, take off · take part in처럼 이야기 탭 문장으로 짝 비교(/blog/same-verb-idiom-pairs/와 겹치지 않게 take · put 문장 위주, 뜻 나열 금지) [카테고리 basics]
-- [ ] look into · look up처럼 숙어 하나에 뜻이 둘일 때 — 뒤에 오는 말(물건 · 일)로 고르는 연습(/blog/english-word-meaning-by-position/와 겹치지 않게 숙어 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
