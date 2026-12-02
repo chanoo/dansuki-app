@@ -39,6 +39,7 @@
 
 - [단숙이 블로그](https://dansuki.com/blog/) · RSS https://dansuki.com/blog/rss.xml
 <!-- blog:start (tool/register_articles.py가 다시 씀) -->
+- [헷갈리는 숙어 · look for와 look after 나눠 외우기](https://dansuki.com/blog/same-verb-idiom-pairs/): look for와 look after, look up과 look up to처럼 같은 동사로 시작해 헷갈리는 영어 숙어를 이야기 속 장면으로 나눠 보는 법과, 짝 카드로 하루 한 짝씩 떠올리는 순서를 정리했어요.
 - [품사 바뀌는 영단어 · 문장 속 자리로 뜻 고르기](https://dansuki.com/blog/english-word-meaning-by-position/): book · face · point처럼 품사가 바뀌면 뜻도 바뀌는 영단어, 문장 속 앞뒤 단어로 뜻을 고르는 법을 정리했어요. a · the 뒤, to · can 뒤 같은 자리 신호와 이야기 속 예문, 공책 연습법까지 담았어요.
 - [영단어 하루 공부량 재는 법 · 3일 세고 새 단어 정하기](https://dansuki.com/blog/measure-daily-word-study-amount/): 영단어 하루 몇 개가 나에게 맞을까요? 평소 시간에 뜻을 가리고 떠올린 단어를 3일 동안 세어 하루 합계를 재고, 거기서 거꾸로 새 단어 수를 정하는 순서와 기록표를 정리했어요.
 - [밀린 영단어 복습 정리 · 며칠 쉬고 돌아왔을 때](https://dansuki.com/blog/catch-up-overdue-word-review/): 며칠 쉬고 돌아와 영단어 복습이 수백 개 밀렸다면 어떻게 할까요? 밀린 양 세기, 하루 합계만큼 나누는 예시 표, 오래된 날짜부터 보는 순서, 새 단어를 다시 시작하는 때를 정리했어요.
