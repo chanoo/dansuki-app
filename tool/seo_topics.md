@@ -39,8 +39,8 @@
 - [x] 늦게 떠오르는 단어, 외운 걸까 — 맞혔지만 한참 걸린 단어를 어떻게 다룰지(Perfetti 2007 범위 안에서, /blog/forgot-english-words-next-day/와 겹치지 않게 속도 확인 연습 위주) [카테고리 memorize] → /blog/slow-to-recall-english-words/ 에 합쳐 다룸(○△× 표시 · 속도 확인)
 - [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
 - [x] 품사가 바뀌면 뜻도 바뀌는 영단어 — book · face · point처럼 문장 속 자리로 뜻 고르기(문법 용어 최소화, /blog/memorize-multiple-meaning-words/와 겹치지 않게 자리 찾기 연습 위주) [카테고리 basics] → /blog/english-word-meaning-by-position/
-- [ ] 단어 시험 범위에 뜻이 여러 개일 때 — 학교 단어 시험 준비를 뜻마다 카드로 나눠 날을 두고 보기(시험일 압박 없이, 평소 공부 습관 위주) [카테고리 daily]
-- [ ] 같은 동사로 시작하는 숙어 나눠 보기 — look for · look after처럼 헷갈리는 짝을 문장 장면으로 구분(뜻 나열 금지, /blog/how-to-memorize-english-idioms/와 겹치지 않게 짝 비교 위주) [카테고리 basics]
+- [ ] 단어 시험 범위에 뜻이 여러 개일 때 (2026-12-02 건너뜀: /blog/memorize-multiple-meaning-words/ · /blog/english-word-meaning-by-position/ FAQ와 크게 겹치고 시험 범위 중심이 되기 쉬움 — 다룰 새 각도가 생기면 쓸 것) — 학교 단어 시험 준비를 뜻마다 카드로 나눠 날을 두고 보기(시험일 압박 없이, 평소 공부 습관 위주) [카테고리 daily]
+- [x] 같은 동사로 시작하는 숙어 나눠 보기 — look for · look after처럼 헷갈리는 짝을 문장 장면으로 구분(뜻 나열 금지, /blog/how-to-memorize-english-idioms/와 겹치지 않게 짝 비교 위주) [카테고리 basics] → /blog/same-verb-idiom-pairs/
 - [ ] 지문에서 막힌 문장으로 빈칸 카드 만들기 — 교과서 · 지문에서 고른 문장을 카드로 바꾸는 순서(단어 · 숙어 공통, 시험일 압박 없이) [카테고리 memorize]
 - [ ] 기능어부터 다시 보기 — because · between · during처럼 문장마다 나오는 초등 기본 어휘를 문장 속에서 바로 떠올리는 연습(Perfetti 2007 범위 안에서, /blog/restart-english-basics/와 겹치지 않게 단어 묶음 · 예문 위주) [카테고리 basics]
 - [ ] 혼자 단어장으로 난이도 맞추는 법 — 거의 다 맞히면 섞고 많이 틀리면 줄이기(Wilson 외 2019 범위 안에서, 85% 숫자를 과장하지 않기) [카테고리 memorize]
@@ -70,3 +70,5 @@
 - [ ] 아이의 하루 단어 양, 부모가 함께 세어 보기 — 아이가 3일 기록을 직접 적고 부모는 숫자 대신 꾸준함을 봐 주는 대화(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
 - [ ] 뒤에 오는 말로 뜻 고르기 — look · run · keep처럼 뒤에 붙는 단어(at · for · into)에 따라 뜻이 갈리는 기본 동사, 이야기 속 문장으로 비교(뜻 나열 금지, /blog/english-word-meaning-by-position/와 겹치지 않게 뒤 단어 위주) [카테고리 basics]
 - [ ] 단어 페이지 예문으로 혼자 퀴즈 만들기 — 이야기 속 문장에서 단어를 가리고 뜻 · 자리를 떠올리는 순서(사이트 출처 범위 안에서) [카테고리 memorize]
+- [ ] take · put 숙어 짝 장면으로 나누기 — put on · put off, take off · take part in처럼 이야기 탭 문장으로 짝 비교(/blog/same-verb-idiom-pairs/와 겹치지 않게 take · put 문장 위주, 뜻 나열 금지) [카테고리 basics]
+- [ ] look into · look up처럼 숙어 하나에 뜻이 둘일 때 — 뒤에 오는 말(물건 · 일)로 고르는 연습(/blog/english-word-meaning-by-position/와 겹치지 않게 숙어 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
