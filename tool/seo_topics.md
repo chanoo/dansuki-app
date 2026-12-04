@@ -41,8 +41,8 @@
 - [x] 품사가 바뀌면 뜻도 바뀌는 영단어 — book · face · point처럼 문장 속 자리로 뜻 고르기(문법 용어 최소화, /blog/memorize-multiple-meaning-words/와 겹치지 않게 자리 찾기 연습 위주) [카테고리 basics] → /blog/english-word-meaning-by-position/
 - [ ] 단어 시험 범위에 뜻이 여러 개일 때 (2026-12-02 건너뜀: /blog/memorize-multiple-meaning-words/ · /blog/english-word-meaning-by-position/ FAQ와 크게 겹치고 시험 범위 중심이 되기 쉬움 — 다룰 새 각도가 생기면 쓸 것) — 학교 단어 시험 준비를 뜻마다 카드로 나눠 날을 두고 보기(시험일 압박 없이, 평소 공부 습관 위주) [카테고리 daily]
 - [x] 같은 동사로 시작하는 숙어 나눠 보기 — look for · look after처럼 헷갈리는 짝을 문장 장면으로 구분(뜻 나열 금지, /blog/how-to-memorize-english-idioms/와 겹치지 않게 짝 비교 위주) [카테고리 basics] → /blog/same-verb-idiom-pairs/
-- [ ] 지문에서 막힌 문장으로 빈칸 카드 만들기 — 교과서 · 지문에서 고른 문장을 카드로 바꾸는 순서(단어 · 숙어 공통, 시험일 압박 없이) [카테고리 memorize]
-- [ ] 기능어부터 다시 보기 — because · between · during처럼 문장마다 나오는 초등 기본 어휘를 문장 속에서 바로 떠올리는 연습(Perfetti 2007 범위 안에서, /blog/restart-english-basics/와 겹치지 않게 단어 묶음 · 예문 위주) [카테고리 basics]
+- [ ] 지문에서 막힌 문장으로 빈칸 카드 만들기 — 교과서 · 지문에서 고른 문장을 카드로 바꾸는 순서(단어 · 숙어 공통, 시험일 압박 없이) [카테고리 memorize] (2026-12-04 건너뜀: /blog/how-to-memorize-english-idioms/의 빈칸 카드 · 지문 FAQ와 크게 겹침 — 단어 쪽 새 각도가 생기면 쓸 것)
+- [x] 기능어부터 다시 보기 — because · between · during처럼 문장마다 나오는 초등 기본 어휘를 문장 속에서 바로 떠올리는 연습(Perfetti 2007 범위 안에서, /blog/restart-english-basics/와 겹치지 않게 단어 묶음 · 예문 위주) [카테고리 basics] → /blog/english-function-words/
 - [ ] 혼자 단어장으로 난이도 맞추는 법 — 거의 다 맞히면 섞고 많이 틀리면 줄이기(Wilson 외 2019 범위 안에서, 85% 숫자를 과장하지 않기) [카테고리 memorize]
 - [ ] 단어 카드 예문 고르는 법 — 교과서 · 지문에서 짧고 장면이 보이는 문장 고르기, 뜻이 드러나는 예문과 아닌 예문 비교(지어낸 효과 숫자 없이) [카테고리 memorize]
 - [ ] 단어 공부, 하루 중 언제 할까 — 짧게 여러 번 나누기와 같은 시간 정하기(수면 · 시간대 효과 숫자 지어내지 않기, 사이트 출처 범위 안에서) [카테고리 daily]
@@ -71,3 +71,5 @@
 - [ ] 뒤에 오는 말로 뜻 고르기 — look · run · keep처럼 뒤에 붙는 단어(at · for · into)에 따라 뜻이 갈리는 기본 동사, 이야기 속 문장으로 비교(뜻 나열 금지, /blog/english-word-meaning-by-position/와 겹치지 않게 뒤 단어 위주) [카테고리 basics]
 - [ ] 단어 페이지 예문으로 혼자 퀴즈 만들기 — 이야기 속 문장에서 단어를 가리고 뜻 · 자리를 떠올리는 순서(사이트 출처 범위 안에서) [카테고리 memorize]
 - [ ] take · put 숙어 짝 장면으로 나누기 — put on · put off, take off · take part in처럼 이야기 탭 문장으로 짝 비교(/blog/same-verb-idiom-pairs/와 겹치지 않게 take · put 문장 위주, 뜻 나열 금지) [카테고리 basics]
+- [ ] 이유를 잇는 말 나눠 보기 — because · so · since가 문장에서 원인 · 결과 중 어느 쪽 앞에 오는지 이야기 속 문장으로 비교(문법 용어 최소화, /blog/english-function-words/와 겹치지 않게 이유 묶음 예문 위주) [카테고리 basics]
+- [ ] 반대를 잇는 말 though · but · although — 두 문장 중 어느 쪽이 더 하고 싶은 말인지 짚는 연습(사이트 출처 범위 안에서, 문법 용어 최소화) [카테고리 basics]
