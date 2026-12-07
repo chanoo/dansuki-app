@@ -43,7 +43,7 @@
 - [x] 같은 동사로 시작하는 숙어 나눠 보기 — look for · look after처럼 헷갈리는 짝을 문장 장면으로 구분(뜻 나열 금지, /blog/how-to-memorize-english-idioms/와 겹치지 않게 짝 비교 위주) [카테고리 basics] → /blog/same-verb-idiom-pairs/
 - [x] 지문에서 막힌 문장으로 빈칸 카드 만들기 — 교과서 · 지문에서 고른 문장을 카드로 바꾸는 순서(단어 · 숙어 공통, 시험일 압박 없이) [카테고리 memorize] → /blog/stuck-sentence-cloze-cards/
 - [x] 기능어부터 다시 보기 — because · between · during처럼 문장마다 나오는 초등 기본 어휘를 문장 속에서 바로 떠올리는 연습(Perfetti 2007 범위 안에서, /blog/restart-english-basics/와 겹치지 않게 단어 묶음 · 예문 위주) [카테고리 basics] → /blog/function-words-in-sentences/
-- [ ] 혼자 단어장으로 난이도 맞추는 법 — 거의 다 맞히면 섞고 많이 틀리면 줄이기(Wilson 외 2019 범위 안에서, 85% 숫자를 과장하지 않기) [카테고리 memorize]
+- [x] 혼자 단어장으로 난이도 맞추는 법 — 거의 다 맞히면 섞고 많이 틀리면 줄이기(Wilson 외 2019 범위 안에서, 85% 숫자를 과장하지 않기) [카테고리 memorize] → /blog/adjust-word-study-difficulty/
 - [ ] 단어 카드 예문 고르는 법 — 교과서 · 지문에서 짧고 장면이 보이는 문장 고르기, 뜻이 드러나는 예문과 아닌 예문 비교(지어낸 효과 숫자 없이) [카테고리 memorize]
 - [ ] 단어 공부, 하루 중 언제 할까 — 짧게 여러 번 나누기와 같은 시간 정하기(수면 · 시간대 효과 숫자 지어내지 않기, 사이트 출처 범위 안에서) [카테고리 daily]
 - [ ] 외래어로 익숙한 영단어 다시 듣기 — 우리말 소리로 굳은 단어(초콜릿 · 바나나 등)를 영어 소리로 다시 익히기, 단어 묶음 위주(/blog/english-word-pronunciation/와 겹치지 않게 목록 · 연습 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
@@ -75,3 +75,5 @@
 - [ ] 빈칸 카드 함께 넘기기 — 학부모 · 형제가 빈칸 문장을 읽어 주고 아이가 말로 채우는 짧은 확인(시험처럼 만들지 않기, 강요 금지) [카테고리 parents]
 - [ ] 앞말 · 뒷말을 잇는 so · but · or 다시 보기 — 짧은 연결어로 두 문장을 이을 때 뒤 문장이 결과 · 반대 · 고르기 중 무엇인지 미리 알아채는 연습(문법 용어 최소화, /blog/function-words-in-sentences/와 겹치지 않게 and · but · so · or 문장 잇기 위주) [카테고리 basics]
 - [ ] 같은 뜻 다른 모양 — during · while, because · because of처럼 뒤에 이름 덩어리가 오는지 문장이 오는지로 고르는 짝 모음, 빈칸 연습 위주(/blog/function-words-in-sentences/와 겹치지 않게 짝 고르기 문제 예시 위주) [카테고리 basics]
+- [ ] 며칠 뒤 확인 따로 적기 — 오늘 연습 결과와 지난주 단어 확인 결과를 두 칸으로 나눠 기록하는 표 예시(Soderstrom & Bjork 2015 범위 안에서, /blog/adjust-word-study-difficulty/와 겹치지 않게 기록 양식 위주) [카테고리 daily]
+- [ ] 아이 단어장이 너무 쉽거나 어려워 보일 때 부모가 할 일 — 맞힌 개수를 함께 세고 하루 양 조절을 아이가 정하게 하기(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
