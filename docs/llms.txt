@@ -39,6 +39,7 @@
 
 - [단숙이 블로그](https://dansuki.com/blog/) · RSS https://dansuki.com/blog/rss.xml
 <!-- blog:start (tool/register_articles.py가 다시 씀) -->
+- [영단어 예문 고르는 법 · 단어 카드에 적을 한 문장](https://dansuki.com/blog/choose-word-card-example-sentences/): 영단어 카드에 어떤 예문을 옮겨 적으면 좋을까요? 카드 뜻과 같은 뜻인지, 장면이 보이는지, 함께 쓰는 말이 있는지 이야기 속 문장을 비교해 고르는 법과 예문으로 떠올리는 순서를 정리했어요.
 - [영단어 난이도 맞추기 · 단어장으로 스스로 하는 법](https://dansuki.com/blog/adjust-word-study-difficulty/): 단어장이 너무 쉽거나 어려울 때, 가리고 떠올린 결과를 세어 난이도를 맞추는 법을 정리했어요. 거의 다 맞히면 섞고, 많이 틀리면 줄이는 순서와 며칠 뒤 확인까지 담았어요.
 - [기능어 영단어 · because · during 문장 속에서 바로 떠올리기](https://dansuki.com/blog/function-words-in-sentences/): because · between · during처럼 문장마다 나오는 기본 어휘를 이야기 속 문장으로 묶어 보고, 뒤에 오는 말을 단서로 바로 떠올리는 연습 순서를 정리했어요.
 - [영어 빈칸 카드 만들기 · 지문에서 막힌 문장으로](https://dansuki.com/blog/stuck-sentence-cloze-cards/): 영어 지문을 읽다 멈춘 문장, 그냥 넘기지 말고 빈칸 카드로 바꿔 보세요. 어떤 문장을 고를지, 어디를 비울지, 앞뒤에 무엇을 쓸지, 언제 다시 볼지 순서대로 정리했어요.
