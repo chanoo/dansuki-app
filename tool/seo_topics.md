@@ -45,11 +45,11 @@
 - [x] 기능어부터 다시 보기 — because · between · during처럼 문장마다 나오는 초등 기본 어휘를 문장 속에서 바로 떠올리는 연습(Perfetti 2007 범위 안에서, /blog/restart-english-basics/와 겹치지 않게 단어 묶음 · 예문 위주) [카테고리 basics] → /blog/function-words-in-sentences/
 - [x] 혼자 단어장으로 난이도 맞추는 법 — 거의 다 맞히면 섞고 많이 틀리면 줄이기(Wilson 외 2019 범위 안에서, 85% 숫자를 과장하지 않기) [카테고리 memorize] → /blog/adjust-word-study-difficulty/
 - [x] 단어 카드 예문 고르는 법 — 교과서 · 지문에서 짧고 장면이 보이는 문장 고르기, 뜻이 드러나는 예문과 아닌 예문 비교(지어낸 효과 숫자 없이) [카테고리 memorize] → /blog/choose-word-card-example-sentences/
-- [ ] 단어 공부, 하루 중 언제 할까 — 짧게 여러 번 나누기와 같은 시간 정하기(수면 · 시간대 효과 숫자 지어내지 않기, 사이트 출처 범위 안에서) [카테고리 daily]
+- [ ] 단어 공부, 하루 중 언제 할까 (2026-12-10 건너뜀: '같은 때 정하기 · 짧게 나누기'는 /blog/english-study-time-with-child/와 크게 겹치고, 시간대 · 수면 효과는 사이트 출처에 없음 — 원문 확인 가능할 때 쓸 것) — 짧게 여러 번 나누기와 같은 시간 정하기(수면 · 시간대 효과 숫자 지어내지 않기, 사이트 출처 범위 안에서) [카테고리 daily]
 - [x] 외래어로 익숙한 영단어 다시 듣기 — 우리말 소리로 굳은 단어(초콜릿 · 바나나 등)를 영어 소리로 다시 익히기, 단어 묶음 위주(/blog/english-word-pronunciation/와 겹치지 않게 목록 · 연습 위주, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/loanword-english-pronunciation/
-- [ ] 소리만 듣고 뜻 떠올리기 연습 — 글자 없이 듣고 뜻을 말하는 혼자 · 둘이 하는 듣기 확인법(사이트 출처 범위 안에서) [카테고리 memorize]
-- [ ] 단어 공부 계획표에 예상 시간 · 실제 시간 적어 보기 — 일주일 기록으로 하루 몫을 아이 스스로 조정하기(시간 숫자 지어내지 않기, /blog/english-study-time-with-child/와 겹치지 않게 기록표 위주) [카테고리 daily]
-- [ ] 집에서 하는 영단어 퀴즈 — 부모 · 형제가 뜻 가리고 다섯 개 묻기, 거꾸로 아이가 묻기(시험처럼 만들지 않기, 사이트 출처 범위 안에서) [카테고리 parents]
+- [ ] 소리만 듣고 뜻 떠올리기 연습 (2026-12-10 건너뜀: /blog/loanword-english-pronunciation/ · /blog/english-word-pronunciation/의 듣고 알아보기 연습과 크게 겹침) — 글자 없이 듣고 뜻을 말하는 혼자 · 둘이 하는 듣기 확인법(사이트 출처 범위 안에서) [카테고리 memorize]
+- [ ] 단어 공부 계획표에 예상 시간 · 실제 시간 적어 보기 (2026-12-10 건너뜀: /blog/measure-daily-word-study-amount/의 3일 기록 · 다시 세기와 크게 겹침) — 일주일 기록으로 하루 몫을 아이 스스로 조정하기(시간 숫자 지어내지 않기, /blog/english-study-time-with-child/와 겹치지 않게 기록표 위주) [카테고리 daily]
+- [x] 집에서 하는 영단어 퀴즈 — 부모 · 형제가 뜻 가리고 다섯 개 묻기, 거꾸로 아이가 묻기(시험처럼 만들지 않기, 사이트 출처 범위 안에서) [카테고리 parents] → /blog/home-english-word-quiz/
 - [ ] 뜻 → 영어 객관식 만들기 — 우리말 뜻을 보고 영어 보기에서 고르는 문제를 철자가 닮은 단어로 짜 보기(Webb 2009 범위 안에서, /blog/multiple-choice-word-quiz/와 겹치지 않게 문제 만들기 예시 위주) [카테고리 memorize]
 - [ ] 헷갈리는 짝 단어 모아 보기 — borrow · lend처럼 방향이 반대인 동사 짝을 예문 장면으로 구분(뜻 나열 금지, 사이트 출처 범위 안에서) [카테고리 basics]
 - [ ] 같은 단어 다른 소리 — record · present처럼 품사에 따라 강세가 옮겨 가는 단어 묶음, 듣고 따라 읽기(/blog/english-word-pronunciation/와 겹치지 않게 단어 목록 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
@@ -81,3 +81,5 @@
 - [ ] 함께 쓰는 말 덩어리로 외우기 — decide to · afraid of · borrow from처럼 단어 뒤에 붙는 말을 카드에 같이 적는 법(숙어와 구분, 사이트 출처 범위 안에서) [카테고리 memorize]
 - [ ] 강세 자리로 알아듣는 두 부분 단어 — hotel · idea · piano처럼 둘째 부분에 힘이 들어가는 기본 어휘를 더 모아 듣기 확인(/blog/loanword-english-pronunciation/와 겹치지 않게 외래어가 아닌 단어 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] 짧은 문장 속에서 줄어드는 소리 — Let's take the bus.처럼 문장에서 약해지는 a · the · to를 듣고 알아보기(사이트 출처 범위 안에서, 규칙 과장 금지) [카테고리 basics]
+- [ ] 다시 볼 단어에 점 찍기 · 지우기 — 집 퀴즈 · 혼자 확인에서 틀린 단어에 점을 찍고, 며칠 뒤 맞히면 지우는 단어장 표시법(/blog/home-english-word-quiz/와 겹치지 않게 표시 규칙 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
+- [ ] 형제 · 자매가 같이 하는 영단어 공부 — 학년이 다른 형제가 각자 범위에서 서로 묻는 법, 비교하지 않는 규칙(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
