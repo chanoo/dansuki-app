@@ -39,6 +39,7 @@
 
 - [단숙이 블로그](https://dansuki.com/blog/) · RSS https://dansuki.com/blog/rss.xml
 <!-- blog:start (tool/register_articles.py가 다시 씀) -->
+- [집에서 하는 영단어 퀴즈 · 시험 대신 다섯 개만](https://dansuki.com/blog/home-english-word-quiz/): 집에서 아이에게 영단어를 물어볼 때 시험처럼 되지 않게 하는 법을 정리했어요. 지난주 단어 다섯 개 고르기, 두 방향으로 묻기, 틀렸을 때 할 말, 아이가 거꾸로 묻는 순서까지 담았어요.
 - [외래어 영단어 발음 · 익숙한 소리 다시 듣기](https://dansuki.com/blog/loanword-english-pronunciation/): 호텔 · 피아노 · 주스처럼 우리말로 익숙한 영단어는 영어로 들으면 다르게 들리기 쉬워요. 힘 주는 자리 · 소리 개수 · 자음이 달라지는 단어를 묶어 보고, 듣고 떠올리는 연습 순서를 정리했어요.
 - [영단어 예문 고르는 법 · 단어 카드에 적을 한 문장](https://dansuki.com/blog/choose-word-card-example-sentences/): 영단어 카드에 어떤 예문을 옮겨 적으면 좋을까요? 카드 뜻과 같은 뜻인지, 장면이 보이는지, 함께 쓰는 말이 있는지 이야기 속 문장을 비교해 고르는 법과 예문으로 떠올리는 순서를 정리했어요.
 - [영단어 난이도 맞추기 · 단어장으로 스스로 하는 법](https://dansuki.com/blog/adjust-word-study-difficulty/): 단어장이 너무 쉽거나 어려울 때, 가리고 떠올린 결과를 세어 난이도를 맞추는 법을 정리했어요. 거의 다 맞히면 섞고, 많이 틀리면 줄이는 순서와 며칠 뒤 확인까지 담았어요.
