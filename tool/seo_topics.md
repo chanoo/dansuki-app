@@ -37,7 +37,7 @@
 - [x] 밀린 영단어 복습 정리하는 법 — 며칠 쉬고 돌아왔을 때 새 단어를 멈추고 하루 양만큼 나눠 정리하기(자책 덜기, /blog/high-school-words-per-day/#backlog를 넘어 실제 정리 예시 위주) [카테고리 daily] → /blog/catch-up-overdue-word-review/
 - [x] 내 하루 공부량 재는 법 — 사흘 동안 떠올리기 방식으로 몇 개를 하는지 세어 보고 새 단어 수를 거꾸로 정하기(시간 · 개수 숫자 지어내지 않기) [카테고리 daily] → /blog/measure-daily-word-study-amount/
 - [x] 늦게 떠오르는 단어, 외운 걸까 — 맞혔지만 한참 걸린 단어를 어떻게 다룰지(Perfetti 2007 범위 안에서, /blog/forgot-english-words-next-day/와 겹치지 않게 속도 확인 연습 위주) [카테고리 memorize] → /blog/slow-to-recall-english-words/ 에 합쳐 다룸(○△× 표시 · 속도 확인)
-- [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 · 12-06 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
+- [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 · 12-06 · 12-11 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
 - [x] 품사가 바뀌면 뜻도 바뀌는 영단어 — book · face · point처럼 문장 속 자리로 뜻 고르기(문법 용어 최소화, /blog/memorize-multiple-meaning-words/와 겹치지 않게 자리 찾기 연습 위주) [카테고리 basics] → /blog/english-word-meaning-by-position/
 - [ ] 단어 시험 범위에 뜻이 여러 개일 때 (2026-12-02 건너뜀: /blog/memorize-multiple-meaning-words/ · /blog/english-word-meaning-by-position/ FAQ와 크게 겹치고 시험 범위 중심이 되기 쉬움 — 다룰 새 각도가 생기면 쓸 것) — 학교 단어 시험 준비를 뜻마다 카드로 나눠 날을 두고 보기(시험일 압박 없이, 평소 공부 습관 위주) [카테고리 daily]
 - [x] 같은 동사로 시작하는 숙어 나눠 보기 — look for · look after처럼 헷갈리는 짝을 문장 장면으로 구분(뜻 나열 금지, /blog/how-to-memorize-english-idioms/와 겹치지 않게 짝 비교 위주) [카테고리 basics] → /blog/same-verb-idiom-pairs/
@@ -50,8 +50,8 @@
 - [ ] 소리만 듣고 뜻 떠올리기 연습 (2026-12-10 건너뜀: /blog/loanword-english-pronunciation/ · /blog/english-word-pronunciation/의 듣고 알아보기 연습과 크게 겹침) — 글자 없이 듣고 뜻을 말하는 혼자 · 둘이 하는 듣기 확인법(사이트 출처 범위 안에서) [카테고리 memorize]
 - [ ] 단어 공부 계획표에 예상 시간 · 실제 시간 적어 보기 (2026-12-10 건너뜀: /blog/measure-daily-word-study-amount/의 3일 기록 · 다시 세기와 크게 겹침) — 일주일 기록으로 하루 몫을 아이 스스로 조정하기(시간 숫자 지어내지 않기, /blog/english-study-time-with-child/와 겹치지 않게 기록표 위주) [카테고리 daily]
 - [x] 집에서 하는 영단어 퀴즈 — 부모 · 형제가 뜻 가리고 다섯 개 묻기, 거꾸로 아이가 묻기(시험처럼 만들지 않기, 사이트 출처 범위 안에서) [카테고리 parents] → /blog/home-english-word-quiz/
-- [ ] 뜻 → 영어 객관식 만들기 — 우리말 뜻을 보고 영어 보기에서 고르는 문제를 철자가 닮은 단어로 짜 보기(Webb 2009 범위 안에서, /blog/multiple-choice-word-quiz/와 겹치지 않게 문제 만들기 예시 위주) [카테고리 memorize]
-- [ ] 헷갈리는 짝 단어 모아 보기 — borrow · lend처럼 방향이 반대인 동사 짝을 예문 장면으로 구분(뜻 나열 금지, 사이트 출처 범위 안에서) [카테고리 basics]
+- [ ] 뜻 → 영어 객관식 만들기 (2026-12-11 건너뜀: /blog/multiple-choice-word-quiz/의 오답 보기 고르기 · 뜻 → 영어 방향 문단과 크게 겹침, 짝 퀴즈 만들기는 /blog/confusing-verb-pairs/에서 다룸) — 우리말 뜻을 보고 영어 보기에서 고르는 문제를 철자가 닮은 단어로 짜 보기(Webb 2009 범위 안에서, /blog/multiple-choice-word-quiz/와 겹치지 않게 문제 만들기 예시 위주) [카테고리 memorize]
+- [x] 헷갈리는 짝 단어 모아 보기 — borrow · lend처럼 방향이 반대인 동사 짝을 예문 장면으로 구분(뜻 나열 금지, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/confusing-verb-pairs/
 - [ ] 같은 단어 다른 소리 — record · present처럼 품사에 따라 강세가 옮겨 가는 단어 묶음, 듣고 따라 읽기(/blog/english-word-pronunciation/와 겹치지 않게 단어 목록 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] 공책 단어장에 ○△× 표시 이어 가기 — 표시가 바뀌는 기록으로 다시 볼 단어 고르기, 한 주 동안 쓰는 예시(/blog/slow-to-recall-english-words/와 겹치지 않게 기록 · 정리 위주) [카테고리 daily]
 - [ ] 단어장 단원 날짜 칸 쓰는 법 — 처음 본 날 · 다시 본 날을 적어 오래 쉰 단원 찾기, 점 찍힌 단어만 옮겨 적는 정리 쪽 만들기(/blog/review-previous-word-range/와 겹치지 않게 기록 양식 예시 위주, 효과 숫자 지어내지 않기) [카테고리 daily]
@@ -83,3 +83,5 @@
 - [ ] 짧은 문장 속에서 줄어드는 소리 — Let's take the bus.처럼 문장에서 약해지는 a · the · to를 듣고 알아보기(사이트 출처 범위 안에서, 규칙 과장 금지) [카테고리 basics]
 - [ ] 다시 볼 단어에 점 찍기 · 지우기 — 집 퀴즈 · 혼자 확인에서 틀린 단어에 점을 찍고, 며칠 뒤 맞히면 지우는 단어장 표시법(/blog/home-english-word-quiz/와 겹치지 않게 표시 규칙 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
 - [ ] 형제 · 자매가 같이 하는 영단어 공부 — 학년이 다른 형제가 각자 범위에서 서로 묻는 법, 비교하지 않는 규칙(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
+- [ ] say · tell · speak · talk 나눠 보기 — 뒤에 사람이 바로 오는지, 말한 내용이 오는지로 고르는 짝 모음, 이야기 속 문장 위주(/blog/confusing-verb-pairs/와 겹치지 않게 '말하다' 동사 넷만, 규칙 과장 금지) [카테고리 basics]
+- [ ] look · see · watch, listen · hear 구분하기 — 일부러 보는지 · 저절로 보이는지를 장면으로 나누기(뜻 나열 금지, /blog/confusing-verb-pairs/와 겹치지 않게 감각 동사 위주, 사이트 출처 범위 안에서) [카테고리 basics]
