@@ -52,7 +52,7 @@
 - [x] 집에서 하는 영단어 퀴즈 — 부모 · 형제가 뜻 가리고 다섯 개 묻기, 거꾸로 아이가 묻기(시험처럼 만들지 않기, 사이트 출처 범위 안에서) [카테고리 parents] → /blog/home-english-word-quiz/
 - [ ] 뜻 → 영어 객관식 만들기 (2026-12-11 건너뜀: /blog/multiple-choice-word-quiz/의 오답 보기 고르기 · 뜻 → 영어 방향 문단과 크게 겹침, 짝 퀴즈 만들기는 /blog/confusing-verb-pairs/에서 다룸) — 우리말 뜻을 보고 영어 보기에서 고르는 문제를 철자가 닮은 단어로 짜 보기(Webb 2009 범위 안에서, /blog/multiple-choice-word-quiz/와 겹치지 않게 문제 만들기 예시 위주) [카테고리 memorize]
 - [x] 헷갈리는 짝 단어 모아 보기 — borrow · lend처럼 방향이 반대인 동사 짝을 예문 장면으로 구분(뜻 나열 금지, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/confusing-verb-pairs/
-- [ ] 같은 단어 다른 소리 — record · present처럼 품사에 따라 강세가 옮겨 가는 단어 묶음, 듣고 따라 읽기(/blog/english-word-pronunciation/와 겹치지 않게 단어 목록 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [x] 같은 단어 다른 소리 — record · present처럼 품사에 따라 강세가 옮겨 가는 단어 묶음, 듣고 따라 읽기(/blog/english-word-pronunciation/와 겹치지 않게 단어 목록 위주, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/noun-verb-stress-words/
 - [ ] 공책 단어장에 ○△× 표시 이어 가기 — 표시가 바뀌는 기록으로 다시 볼 단어 고르기, 한 주 동안 쓰는 예시(/blog/slow-to-recall-english-words/와 겹치지 않게 기록 · 정리 위주) [카테고리 daily]
 - [ ] 단어장 단원 날짜 칸 쓰는 법 — 처음 본 날 · 다시 본 날을 적어 오래 쉰 단원 찾기, 점 찍힌 단어만 옮겨 적는 정리 쪽 만들기(/blog/review-previous-word-range/와 겹치지 않게 기록 양식 예시 위주, 효과 숫자 지어내지 않기) [카테고리 daily]
 - [ ] 영단어 공부 다시 시작한 아이에게 건넬 말 — 지난 범위를 잊었을 때 탓하지 않고 함께 다시 펴는 법(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
@@ -85,3 +85,5 @@
 - [ ] 형제 · 자매가 같이 하는 영단어 공부 — 학년이 다른 형제가 각자 범위에서 서로 묻는 법, 비교하지 않는 규칙(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
 - [ ] say · tell · speak · talk 나눠 보기 — 뒤에 사람이 바로 오는지, 말한 내용이 오는지로 고르는 짝 모음, 이야기 속 문장 위주(/blog/confusing-verb-pairs/와 겹치지 않게 '말하다' 동사 넷만, 규칙 과장 금지) [카테고리 basics]
 - [ ] look · see · watch, listen · hear 구분하기 — 일부러 보는지 · 저절로 보이는지를 장면으로 나누기(뜻 나열 금지, /blog/confusing-verb-pairs/와 겹치지 않게 감각 동사 위주, 사이트 출처 범위 안에서) [카테고리 basics]
+- [ ] 사전 발음 표시 읽는 법 — 사전에서 힘 주는 자리 표시(ˈ)와 품사별 발음 줄을 찾는 순서, 발음 기호를 다 몰라도 되는 범위(규칙 과장 금지, /blog/noun-verb-stress-words/와 겹치지 않게 사전 보기 위주) [카테고리 basics]
+- [ ] 같은 철자 다른 단어 — desert · dessert, quite · quiet처럼 글자 하나 · 순서로 갈리는 기본 어휘 짝을 소리와 함께 구분(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics]
