@@ -53,13 +53,13 @@
 - [ ] 뜻 → 영어 객관식 만들기 (2026-12-11 건너뜀: /blog/multiple-choice-word-quiz/의 오답 보기 고르기 · 뜻 → 영어 방향 문단과 크게 겹침, 짝 퀴즈 만들기는 /blog/confusing-verb-pairs/에서 다룸) — 우리말 뜻을 보고 영어 보기에서 고르는 문제를 철자가 닮은 단어로 짜 보기(Webb 2009 범위 안에서, /blog/multiple-choice-word-quiz/와 겹치지 않게 문제 만들기 예시 위주) [카테고리 memorize]
 - [x] 헷갈리는 짝 단어 모아 보기 — borrow · lend처럼 방향이 반대인 동사 짝을 예문 장면으로 구분(뜻 나열 금지, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/confusing-verb-pairs/
 - [x] 같은 단어 다른 소리 — record · present처럼 품사에 따라 강세가 옮겨 가는 단어 묶음, 듣고 따라 읽기(/blog/english-word-pronunciation/와 겹치지 않게 단어 목록 위주, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/noun-verb-stress-words/
-- [ ] 공책 단어장에 ○△× 표시 이어 가기 — 표시가 바뀌는 기록으로 다시 볼 단어 고르기, 한 주 동안 쓰는 예시(/blog/slow-to-recall-english-words/와 겹치지 않게 기록 · 정리 위주) [카테고리 daily]
-- [ ] 단어장 단원 날짜 칸 쓰는 법 — 처음 본 날 · 다시 본 날을 적어 오래 쉰 단원 찾기, 점 찍힌 단어만 옮겨 적는 정리 쪽 만들기(/blog/review-previous-word-range/와 겹치지 않게 기록 양식 예시 위주, 효과 숫자 지어내지 않기) [카테고리 daily]
-- [ ] 영단어 공부 다시 시작한 아이에게 건넬 말 — 지난 범위를 잊었을 때 탓하지 않고 함께 다시 펴는 법(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
-- [ ] 소리 나지 않는 글자가 있는 단어 가족 — know · knowledge, sign · design처럼 같은 글자 덩어리를 가진 단어끼리 철자 자리 이어 보기(기본 어휘 안에서, 규칙 과장 금지, /blog/silent-letters-double-letters/와 겹치지 않게 단어 가족 위주) [카테고리 basics]
-- [ ] 받아쓰기로 철자 확인하기 — 가족이나 친구가 뜻 · 소리를 불러 주고 쓰는 짧은 확인법(시험처럼 만들지 않기, 사이트 출처 범위 안에서) [카테고리 parents]
-- [ ] 쉬운 말로 바꿔 쓰기 연습 — 영작하다 막힌 단어를 이미 아는 기본 어휘로 풀어 쓰는 법(tell ~ about 등), 나중에 원래 단어로 다시 써 보기(/blog/words-not-coming-when-writing/와 겹치지 않게 바꿔 쓰기 예시 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
-- [ ] 동사 과거형까지 같이 떠올리기 — forget · forgot처럼 문장에 쓸 때 모양이 바뀌는 기본 동사 묶음, 한 줄 문장으로 확인(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics]
+- [ ] 공책 단어장에 ○△× 표시 이어 가기 (2026-12-13 건너뜀: /blog/slow-to-recall-english-words/의 표시별 다음 할 일 · 날짜 적기와 /blog/adjust-word-study-difficulty/의 ○ 세기와 크게 겹침) — 표시가 바뀌는 기록으로 다시 볼 단어 고르기, 한 주 동안 쓰는 예시(/blog/slow-to-recall-english-words/와 겹치지 않게 기록 · 정리 위주) [카테고리 daily]
+- [ ] 단어장 단원 날짜 칸 쓰는 법 (2026-12-13 건너뜀: /blog/review-previous-word-range/의 단원 첫머리 날짜 칸과 크게 겹침) — 처음 본 날 · 다시 본 날을 적어 오래 쉰 단원 찾기, 점 찍힌 단어만 옮겨 적는 정리 쪽 만들기(/blog/review-previous-word-range/와 겹치지 않게 기록 양식 예시 위주, 효과 숫자 지어내지 않기) [카테고리 daily]
+- [ ] 영단어 공부 다시 시작한 아이에게 건넬 말 (2026-12-13 건너뜀: /blog/english-study-time-with-child/의 빠진 날 다시 시작 · 바꿔 말해 보기와 크게 겹침) — 지난 범위를 잊었을 때 탓하지 않고 함께 다시 펴는 법(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
+- [ ] 소리 나지 않는 글자가 있는 단어 가족 (2026-12-13 건너뜀: /blog/silent-letters-double-letters/에서 know · knowledge 이어 보기까지 다룸) — know · knowledge, sign · design처럼 같은 글자 덩어리를 가진 단어끼리 철자 자리 이어 보기(기본 어휘 안에서, 규칙 과장 금지, /blog/silent-letters-double-letters/와 겹치지 않게 단어 가족 위주) [카테고리 basics]
+- [ ] 받아쓰기로 철자 확인하기 (2026-12-13 건너뜀: /blog/home-english-word-quiz/ · /blog/how-to-memorize-english-spelling/과 크게 겹침) — 가족이나 친구가 뜻 · 소리를 불러 주고 쓰는 짧은 확인법(시험처럼 만들지 않기, 사이트 출처 범위 안에서) [카테고리 parents]
+- [ ] 쉬운 말로 바꿔 쓰기 연습 (2026-12-13 건너뜀: /blog/words-not-coming-when-writing/의 tell ~ about 바꿔 쓰기 문단과 겹침) — 영작하다 막힌 단어를 이미 아는 기본 어휘로 풀어 쓰는 법(tell ~ about 등), 나중에 원래 단어로 다시 써 보기(/blog/words-not-coming-when-writing/와 겹치지 않게 바꿔 쓰기 예시 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [x] 동사 과거형까지 같이 떠올리기 — forget · forgot처럼 문장에 쓸 때 모양이 바뀌는 기본 동사 묶음, 한 줄 문장으로 확인(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/irregular-past-tense-verbs/
 - [ ] 문장 앞 덧붙는 말 알아보기 — In the morning · Because it was cold처럼 맨 앞에 오는 때 · 장소 · 이유 덩어리를 괄호로 묶는 연습, 쉼표 신호 위주(/blog/find-subject-and-verb/와 겹치지 않게 앞 덩어리 예문 모음, 문법 용어 최소화) [카테고리 basics]
 - [ ] that · who 뒤 작은 문장 묶어 읽기 — 명사 뒤에 붙는 설명 문장을 한 덩어리로 보는 연습(문법 용어 최소화, /blog/find-subject-and-verb/와 겹치지 않게 꾸미는 문장 예문 위주) [카테고리 basics]
 - [ ] 이야기 다시 읽기 — 한 번 읽은 이야기를 며칠 뒤 다시 펴서 덜 멈추는지 확인하는 법(Perfetti 2007 범위 안에서, /blog/start-reading-easy-stories/와 겹치지 않게 다시 읽기 기록 위주) [카테고리 basics]
@@ -87,3 +87,5 @@
 - [ ] look · see · watch, listen · hear 구분하기 — 일부러 보는지 · 저절로 보이는지를 장면으로 나누기(뜻 나열 금지, /blog/confusing-verb-pairs/와 겹치지 않게 감각 동사 위주, 사이트 출처 범위 안에서) [카테고리 basics]
 - [ ] 사전 발음 표시 읽는 법 — 사전에서 힘 주는 자리 표시(ˈ)와 품사별 발음 줄을 찾는 순서, 발음 기호를 다 몰라도 되는 범위(규칙 과장 금지, /blog/noun-verb-stress-words/와 겹치지 않게 사전 보기 위주) [카테고리 basics]
 - [ ] 같은 철자 다른 단어 — desert · dessert, quite · quiet처럼 글자 하나 · 순서로 갈리는 기본 어휘 짝을 소리와 함께 구분(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [ ] 과거형 세 번째 모양 알아보기 — have gone · was taken처럼 이야기 속에서 만나는 세 번째 모양을 문장으로 묶어 보기(문법 용어 최소화, /blog/irregular-past-tense-verbs/와 겹치지 않게 have · was 뒤 모양 위주, 사이트 출처 범위 안에서) [카테고리 basics]
+- [ ] 이야기 속 과거형 동사로 원래 모양 떠올리기 — 이야기 한 문단에서 동사에 밑줄 긋고 원래 모양을 적는 읽기 연습(/blog/irregular-past-tense-verbs/와 겹치지 않게 읽기 기록 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
