@@ -37,7 +37,7 @@
 - [x] 밀린 영단어 복습 정리하는 법 — 며칠 쉬고 돌아왔을 때 새 단어를 멈추고 하루 양만큼 나눠 정리하기(자책 덜기, /blog/high-school-words-per-day/#backlog를 넘어 실제 정리 예시 위주) [카테고리 daily] → /blog/catch-up-overdue-word-review/
 - [x] 내 하루 공부량 재는 법 — 사흘 동안 떠올리기 방식으로 몇 개를 하는지 세어 보고 새 단어 수를 거꾸로 정하기(시간 · 개수 숫자 지어내지 않기) [카테고리 daily] → /blog/measure-daily-word-study-amount/
 - [x] 늦게 떠오르는 단어, 외운 걸까 — 맞혔지만 한참 걸린 단어를 어떻게 다룰지(Perfetti 2007 범위 안에서, /blog/forgot-english-words-next-day/와 겹치지 않게 속도 확인 연습 위주) [카테고리 memorize] → /blog/slow-to-recall-english-words/ 에 합쳐 다룸(○△× 표시 · 속도 확인)
-- [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 · 12-06 · 12-11 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
+- [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 · 12-06 · 12-11 · 12-14 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
 - [x] 품사가 바뀌면 뜻도 바뀌는 영단어 — book · face · point처럼 문장 속 자리로 뜻 고르기(문법 용어 최소화, /blog/memorize-multiple-meaning-words/와 겹치지 않게 자리 찾기 연습 위주) [카테고리 basics] → /blog/english-word-meaning-by-position/
 - [ ] 단어 시험 범위에 뜻이 여러 개일 때 (2026-12-02 건너뜀: /blog/memorize-multiple-meaning-words/ · /blog/english-word-meaning-by-position/ FAQ와 크게 겹치고 시험 범위 중심이 되기 쉬움 — 다룰 새 각도가 생기면 쓸 것) — 학교 단어 시험 준비를 뜻마다 카드로 나눠 날을 두고 보기(시험일 압박 없이, 평소 공부 습관 위주) [카테고리 daily]
 - [x] 같은 동사로 시작하는 숙어 나눠 보기 — look for · look after처럼 헷갈리는 짝을 문장 장면으로 구분(뜻 나열 금지, /blog/how-to-memorize-english-idioms/와 겹치지 않게 짝 비교 위주) [카테고리 basics] → /blog/same-verb-idiom-pairs/
@@ -60,10 +60,10 @@
 - [ ] 받아쓰기로 철자 확인하기 (2026-12-13 건너뜀: /blog/home-english-word-quiz/ · /blog/how-to-memorize-english-spelling/과 크게 겹침) — 가족이나 친구가 뜻 · 소리를 불러 주고 쓰는 짧은 확인법(시험처럼 만들지 않기, 사이트 출처 범위 안에서) [카테고리 parents]
 - [ ] 쉬운 말로 바꿔 쓰기 연습 (2026-12-13 건너뜀: /blog/words-not-coming-when-writing/의 tell ~ about 바꿔 쓰기 문단과 겹침) — 영작하다 막힌 단어를 이미 아는 기본 어휘로 풀어 쓰는 법(tell ~ about 등), 나중에 원래 단어로 다시 써 보기(/blog/words-not-coming-when-writing/와 겹치지 않게 바꿔 쓰기 예시 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [x] 동사 과거형까지 같이 떠올리기 — forget · forgot처럼 문장에 쓸 때 모양이 바뀌는 기본 동사 묶음, 한 줄 문장으로 확인(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/irregular-past-tense-verbs/
-- [ ] 문장 앞 덧붙는 말 알아보기 — In the morning · Because it was cold처럼 맨 앞에 오는 때 · 장소 · 이유 덩어리를 괄호로 묶는 연습, 쉼표 신호 위주(/blog/find-subject-and-verb/와 겹치지 않게 앞 덩어리 예문 모음, 문법 용어 최소화) [카테고리 basics]
-- [ ] that · who 뒤 작은 문장 묶어 읽기 — 명사 뒤에 붙는 설명 문장을 한 덩어리로 보는 연습(문법 용어 최소화, /blog/find-subject-and-verb/와 겹치지 않게 꾸미는 문장 예문 위주) [카테고리 basics]
-- [ ] 이야기 다시 읽기 — 한 번 읽은 이야기를 며칠 뒤 다시 펴서 덜 멈추는지 확인하는 법(Perfetti 2007 범위 안에서, /blog/start-reading-easy-stories/와 겹치지 않게 다시 읽기 기록 위주) [카테고리 basics]
-- [ ] 아이와 같은 이야기 함께 읽기 — 학부모가 줄거리를 묻는 대화로 읽기를 이어 주는 법(시험처럼 만들지 않기, 강요 금지) [카테고리 parents]
+- [ ] 문장 앞 덧붙는 말 알아보기 (2026-12-14 건너뜀: /blog/find-subject-and-verb/의 '문장 앞에 다른 말이 먼저 나오면요?' 절과 크게 겹침) — In the morning · Because it was cold처럼 맨 앞에 오는 때 · 장소 · 이유 덩어리를 괄호로 묶는 연습, 쉼표 신호 위주(/blog/find-subject-and-verb/와 겹치지 않게 앞 덩어리 예문 모음, 문법 용어 최소화) [카테고리 basics]
+- [ ] that · who 뒤 작은 문장 묶어 읽기 (2026-12-14 건너뜀: /blog/find-subject-and-verb/의 긴 주어 표 · that 뒤 작은 문장 설명과 크게 겹침) — 명사 뒤에 붙는 설명 문장을 한 덩어리로 보는 연습(문법 용어 최소화, /blog/find-subject-and-verb/와 겹치지 않게 꾸미는 문장 예문 위주) [카테고리 basics]
+- [ ] 이야기 다시 읽기 (2026-12-14 건너뜀: /blog/start-reading-easy-stories/의 세 번 읽기 순서 · 같은 문단 다시 읽기 FAQ와 크게 겹침) — 한 번 읽은 이야기를 며칠 뒤 다시 펴서 덜 멈추는지 확인하는 법(Perfetti 2007 범위 안에서, /blog/start-reading-easy-stories/와 겹치지 않게 다시 읽기 기록 위주) [카테고리 basics]
+- [x] 아이와 같은 이야기 함께 읽기 — 학부모가 줄거리를 묻는 대화로 읽기를 이어 주는 법(시험처럼 만들지 않기, 강요 금지) [카테고리 parents] → /blog/read-stories-with-child/
 - [ ] 아이가 단어 공부를 며칠 쉬었을 때 부모가 할 말 · 하지 않을 말 — 밀린 양을 함께 세고 나누는 대화(탓하지 않기, /blog/catch-up-overdue-word-review/와 겹치지 않게 대화 예시 위주, 강요 금지) [카테고리 parents]
 - [ ] 방학 · 여행 전에 단어 공부 미리 정리하기 — 쉬기 전 복습 위주로 바꾸고 새 단어를 줄여 두는 법(시험일 압박 없이, 사이트 출처 범위 안에서) [카테고리 daily]
 - [ ] 영단어 공부 시간을 단어 수 대신 시간으로 정해도 될까 — 하루 몇 분으로 정했을 때 새 단어 · 복습을 어떻게 나눌지(시간 숫자 지어내지 않기, /blog/measure-daily-word-study-amount/와 겹치지 않게 시간 기준 계획 위주) [카테고리 daily]
@@ -89,3 +89,5 @@
 - [ ] 같은 철자 다른 단어 — desert · dessert, quite · quiet처럼 글자 하나 · 순서로 갈리는 기본 어휘 짝을 소리와 함께 구분(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] 과거형 세 번째 모양 알아보기 — have gone · was taken처럼 이야기 속에서 만나는 세 번째 모양을 문장으로 묶어 보기(문법 용어 최소화, /blog/irregular-past-tense-verbs/와 겹치지 않게 have · was 뒤 모양 위주, 사이트 출처 범위 안에서) [카테고리 basics]
 - [ ] 이야기 속 과거형 동사로 원래 모양 떠올리기 — 이야기 한 문단에서 동사에 밑줄 긋고 원래 모양을 적는 읽기 연습(/blog/irregular-past-tense-verbs/와 겹치지 않게 읽기 기록 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [ ] 아이가 고른 이야기 속 장면 그려 말하기 — 영어로 읽은 장면을 우리말로 설명하며 인물 · 사건 순서 정리하기(시험처럼 만들지 않기, /blog/read-stories-with-child/와 겹치지 않게 아이 혼자 하는 줄거리 정리 위주) [카테고리 basics]
+- [ ] 이야기 속 인물 이름 · 장소 표시하기 — 처음 읽는 이야기에서 고유 이름을 모르는 단어와 구분해 넘기는 법(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics]
