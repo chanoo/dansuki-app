@@ -37,7 +37,7 @@
 - [x] 밀린 영단어 복습 정리하는 법 — 며칠 쉬고 돌아왔을 때 새 단어를 멈추고 하루 양만큼 나눠 정리하기(자책 덜기, /blog/high-school-words-per-day/#backlog를 넘어 실제 정리 예시 위주) [카테고리 daily] → /blog/catch-up-overdue-word-review/
 - [x] 내 하루 공부량 재는 법 — 사흘 동안 떠올리기 방식으로 몇 개를 하는지 세어 보고 새 단어 수를 거꾸로 정하기(시간 · 개수 숫자 지어내지 않기) [카테고리 daily] → /blog/measure-daily-word-study-amount/
 - [x] 늦게 떠오르는 단어, 외운 걸까 — 맞혔지만 한참 걸린 단어를 어떻게 다룰지(Perfetti 2007 범위 안에서, /blog/forgot-english-words-next-day/와 겹치지 않게 속도 확인 연습 위주) [카테고리 memorize] → /blog/slow-to-recall-english-words/ 에 합쳐 다룸(○△× 표시 · 속도 확인)
-- [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 · 12-06 · 12-11 · 12-14 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
+- [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 · 12-06 · 12-11 · 12-14 · 12-17 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
 - [x] 품사가 바뀌면 뜻도 바뀌는 영단어 — book · face · point처럼 문장 속 자리로 뜻 고르기(문법 용어 최소화, /blog/memorize-multiple-meaning-words/와 겹치지 않게 자리 찾기 연습 위주) [카테고리 basics] → /blog/english-word-meaning-by-position/
 - [ ] 단어 시험 범위에 뜻이 여러 개일 때 (2026-12-02 건너뜀: /blog/memorize-multiple-meaning-words/ · /blog/english-word-meaning-by-position/ FAQ와 크게 겹치고 시험 범위 중심이 되기 쉬움 — 다룰 새 각도가 생기면 쓸 것) — 학교 단어 시험 준비를 뜻마다 카드로 나눠 날을 두고 보기(시험일 압박 없이, 평소 공부 습관 위주) [카테고리 daily]
 - [x] 같은 동사로 시작하는 숙어 나눠 보기 — look for · look after처럼 헷갈리는 짝을 문장 장면으로 구분(뜻 나열 금지, /blog/how-to-memorize-english-idioms/와 겹치지 않게 짝 비교 위주) [카테고리 basics] → /blog/same-verb-idiom-pairs/
@@ -75,10 +75,10 @@
 - [ ] 빈칸 카드 함께 넘기기 (2026-12-16 건너뜀: /blog/home-english-word-quiz/와 /blog/stuck-sentence-cloze-cards/를 합친 내용과 크게 겹침) — 학부모 · 형제가 빈칸 문장을 읽어 주고 아이가 말로 채우는 짧은 확인(시험처럼 만들지 않기, 강요 금지) [카테고리 parents]
 - [x] 앞말 · 뒷말을 잇는 so · but · or 다시 보기 — 짧은 연결어로 두 문장을 이을 때 뒤 문장이 결과 · 반대 · 고르기 중 무엇인지 미리 알아채는 연습(문법 용어 최소화, /blog/function-words-in-sentences/와 겹치지 않게 and · but · so · or 문장 잇기 위주) [카테고리 basics] → /blog/and-but-so-or-sentences/
 - [ ] 같은 뜻 다른 모양 (2026-12-16 건너뜀: /blog/function-words-in-sentences/의 '뒤를 보고 나누는 짝'에서 during · while, because · without을 이미 다룸) — during · while, because · because of처럼 뒤에 이름 덩어리가 오는지 문장이 오는지로 고르는 짝 모음, 빈칸 연습 위주(/blog/function-words-in-sentences/와 겹치지 않게 짝 고르기 문제 예시 위주) [카테고리 basics]
-- [ ] 며칠 뒤 확인 따로 적기 — 오늘 연습 결과와 지난주 단어 확인 결과를 두 칸으로 나눠 기록하는 표 예시(Soderstrom & Bjork 2015 범위 안에서, /blog/adjust-word-study-difficulty/와 겹치지 않게 기록 양식 위주) [카테고리 daily]
-- [ ] 아이 단어장이 너무 쉽거나 어려워 보일 때 부모가 할 일 — 맞힌 개수를 함께 세고 하루 양 조절을 아이가 정하게 하기(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
-- [ ] 사전에서 뜻 고르기 — 사전 첫 뜻이 지문에 안 맞을 때 예문 · 앞뒤 단어로 맞는 뜻 찾는 순서(/blog/english-word-meaning-by-position/와 겹치지 않게 사전 쓰는 법 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
-- [ ] 함께 쓰는 말 덩어리로 외우기 — decide to · afraid of · borrow from처럼 단어 뒤에 붙는 말을 카드에 같이 적는 법(숙어와 구분, 사이트 출처 범위 안에서) [카테고리 memorize]
+- [ ] 며칠 뒤 확인 따로 적기 (2026-12-17 건너뜀: /blog/adjust-word-study-difficulty/의 '오늘 연습 결과와 며칠 뒤 확인 결과를 따로 적어 두고' 상자와 크게 겹침) — 오늘 연습 결과와 지난주 단어 확인 결과를 두 칸으로 나눠 기록하는 표 예시(Soderstrom & Bjork 2015 범위 안에서, /blog/adjust-word-study-difficulty/와 겹치지 않게 기록 양식 위주) [카테고리 daily]
+- [ ] 아이 단어장이 너무 쉽거나 어려워 보일 때 부모가 할 일 (2026-12-17 건너뜀: /blog/adjust-word-study-difficulty/의 세기 · 줄이기 순서와 /blog/english-study-time-with-child/의 함께 정하기와 크게 겹침) — 맞힌 개수를 함께 세고 하루 양 조절을 아이가 정하게 하기(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
+- [ ] 사전에서 뜻 고르기 (2026-12-17 미룸: 네트워크 제한으로 사전 화면 · 뜻 배열을 직접 확인할 수 없음 — 확인 가능할 때 쓸 것) — 사전 첫 뜻이 지문에 안 맞을 때 예문 · 앞뒤 단어로 맞는 뜻 찾는 순서(/blog/english-word-meaning-by-position/와 겹치지 않게 사전 쓰는 법 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [x] 함께 쓰는 말 덩어리로 외우기 — decide to · afraid of · borrow from처럼 단어 뒤에 붙는 말을 카드에 같이 적는 법(숙어와 구분, 사이트 출처 범위 안에서) [카테고리 memorize] → /blog/words-with-partner-prepositions/
 - [ ] 강세 자리로 알아듣는 두 부분 단어 — hotel · idea · piano처럼 둘째 부분에 힘이 들어가는 기본 어휘를 더 모아 듣기 확인(/blog/loanword-english-pronunciation/와 겹치지 않게 외래어가 아닌 단어 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] 짧은 문장 속에서 줄어드는 소리 — Let's take the bus.처럼 문장에서 약해지는 a · the · to를 듣고 알아보기(사이트 출처 범위 안에서, 규칙 과장 금지) [카테고리 basics]
 - [ ] 다시 볼 단어에 점 찍기 · 지우기 — 집 퀴즈 · 혼자 확인에서 틀린 단어에 점을 찍고, 며칠 뒤 맞히면 지우는 단어장 표시법(/blog/home-english-word-quiz/와 겹치지 않게 표시 규칙 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
@@ -95,3 +95,5 @@
 - [ ] 입다 · 쓰다 · 신다가 모두 put on인 영단어 — wear와 put on 구분(입는 동작 · 입고 있는 상태), 이야기 속 문장으로 비교(규칙 과장 금지, 사이트 출처 범위 안에서) [카테고리 basics]
 - [ ] so that · in order to, '~하도록' 두 모양 — 이야기 속 목적 문장을 모아 결과(, so)와 목적(so that)을 구분하는 연습(문법 용어 최소화, /blog/and-but-so-or-sentences/와 겹치지 않게 목적 문장 위주) [카테고리 basics]
 - [ ] 명령문 뒤 and · or — Hurry up, and you'll catch it. / Hurry up, or you'll miss it.처럼 약속과 경고를 가르는 문장 짝(규칙 과장 금지, 이야기 · 단어 페이지 예문 위주) [카테고리 basics]
+- [ ] 붙는 말이 없는 동사 — discuss · enter · marry처럼 우리말 조사 때문에 뒤에 말을 잘못 넣기 쉬운 기본 동사를 이야기 속 문장으로 모아 보기(규칙 과장 금지, /blog/words-with-partner-prepositions/와 겹치지 않게 '붙지 않는' 쪽 위주) [카테고리 basics]
+- [ ] 감정 형용사 뒤에 붙는 말 — proud of · worried about · surprised at처럼 이야기 속 인물의 감정 문장으로 모아 보기(/blog/words-with-partner-prepositions/와 겹치지 않게 감정 형용사만, 효과 숫자 지어내지 않기) [카테고리 basics]
