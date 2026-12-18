@@ -79,8 +79,8 @@
 - [ ] 아이 단어장이 너무 쉽거나 어려워 보일 때 부모가 할 일 (2026-12-17 건너뜀: /blog/adjust-word-study-difficulty/의 세기 · 줄이기 순서와 /blog/english-study-time-with-child/의 함께 정하기와 크게 겹침) — 맞힌 개수를 함께 세고 하루 양 조절을 아이가 정하게 하기(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
 - [ ] 사전에서 뜻 고르기 (2026-12-17 미룸: 네트워크 제한으로 사전 화면 · 뜻 배열을 직접 확인할 수 없음 — 확인 가능할 때 쓸 것) — 사전 첫 뜻이 지문에 안 맞을 때 예문 · 앞뒤 단어로 맞는 뜻 찾는 순서(/blog/english-word-meaning-by-position/와 겹치지 않게 사전 쓰는 법 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [x] 함께 쓰는 말 덩어리로 외우기 — decide to · afraid of · borrow from처럼 단어 뒤에 붙는 말을 카드에 같이 적는 법(숙어와 구분, 사이트 출처 범위 안에서) [카테고리 memorize] → /blog/words-with-partner-prepositions/
-- [ ] 강세 자리로 알아듣는 두 부분 단어 — hotel · idea · piano처럼 둘째 부분에 힘이 들어가는 기본 어휘를 더 모아 듣기 확인(/blog/loanword-english-pronunciation/와 겹치지 않게 외래어가 아닌 단어 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
-- [ ] 짧은 문장 속에서 줄어드는 소리 — Let's take the bus.처럼 문장에서 약해지는 a · the · to를 듣고 알아보기(사이트 출처 범위 안에서, 규칙 과장 금지) [카테고리 basics]
+- [ ] 강세 자리로 알아듣는 두 부분 단어 (2026-12-18 건너뜀: /blog/loanword-english-pronunciation/에서 hotel · idea · piano 같은 두 부분 단어의 힘 자리를 이미 다룸) — hotel · idea · piano처럼 둘째 부분에 힘이 들어가는 기본 어휘를 더 모아 듣기 확인(/blog/loanword-english-pronunciation/와 겹치지 않게 외래어가 아닌 단어 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [x] 짧은 문장 속에서 줄어드는 소리 — Let's take the bus.처럼 문장에서 약해지는 a · the · to를 듣고 알아보기(사이트 출처 범위 안에서, 규칙 과장 금지) [카테고리 basics] → /blog/weak-sounds-in-sentences/
 - [ ] 다시 볼 단어에 점 찍기 · 지우기 — 집 퀴즈 · 혼자 확인에서 틀린 단어에 점을 찍고, 며칠 뒤 맞히면 지우는 단어장 표시법(/blog/home-english-word-quiz/와 겹치지 않게 표시 규칙 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
 - [ ] 형제 · 자매가 같이 하는 영단어 공부 — 학년이 다른 형제가 각자 범위에서 서로 묻는 법, 비교하지 않는 규칙(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
 - [ ] say · tell · speak · talk 나눠 보기 — 뒤에 사람이 바로 오는지, 말한 내용이 오는지로 고르는 짝 모음, 이야기 속 문장 위주(/blog/confusing-verb-pairs/와 겹치지 않게 '말하다' 동사 넷만, 규칙 과장 금지) [카테고리 basics]
@@ -97,3 +97,5 @@
 - [ ] 명령문 뒤 and · or — Hurry up, and you'll catch it. / Hurry up, or you'll miss it.처럼 약속과 경고를 가르는 문장 짝(규칙 과장 금지, 이야기 · 단어 페이지 예문 위주) [카테고리 basics]
 - [ ] 붙는 말이 없는 동사 — discuss · enter · marry처럼 우리말 조사 때문에 뒤에 말을 잘못 넣기 쉬운 기본 동사를 이야기 속 문장으로 모아 보기(규칙 과장 금지, /blog/words-with-partner-prepositions/와 겹치지 않게 '붙지 않는' 쪽 위주) [카테고리 basics]
 - [ ] 감정 형용사 뒤에 붙는 말 — proud of · worried about · surprised at처럼 이야기 속 인물의 감정 문장으로 모아 보기(/blog/words-with-partner-prepositions/와 겹치지 않게 감정 형용사만, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [ ] 문장 속에서 이어지는 소리 — an apple · pick it up처럼 앞 단어 끝 자음이 뒤 모음에 붙는 자리를 이야기 문장으로 듣기(규칙 과장 금지, /blog/weak-sounds-in-sentences/와 겹치지 않게 이어 붙는 자리 위주) [카테고리 basics]
+- [ ] 문장에서 힘 주는 단어 찾아 읽기 — 이야기 한 문장에서 뜻을 실은 단어에 점을 찍고 그 단어만 이어 읽어 뜻 잡기(/blog/weak-sounds-in-sentences/와 겹치지 않게 내용어 고르기 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
