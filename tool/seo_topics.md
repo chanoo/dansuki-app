@@ -81,9 +81,9 @@
 - [x] 함께 쓰는 말 덩어리로 외우기 — decide to · afraid of · borrow from처럼 단어 뒤에 붙는 말을 카드에 같이 적는 법(숙어와 구분, 사이트 출처 범위 안에서) [카테고리 memorize] → /blog/words-with-partner-prepositions/
 - [ ] 강세 자리로 알아듣는 두 부분 단어 (2026-12-18 건너뜀: /blog/loanword-english-pronunciation/에서 hotel · idea · piano 같은 두 부분 단어의 힘 자리를 이미 다룸) — hotel · idea · piano처럼 둘째 부분에 힘이 들어가는 기본 어휘를 더 모아 듣기 확인(/blog/loanword-english-pronunciation/와 겹치지 않게 외래어가 아닌 단어 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [x] 짧은 문장 속에서 줄어드는 소리 — Let's take the bus.처럼 문장에서 약해지는 a · the · to를 듣고 알아보기(사이트 출처 범위 안에서, 규칙 과장 금지) [카테고리 basics] → /blog/weak-sounds-in-sentences/
-- [ ] 다시 볼 단어에 점 찍기 · 지우기 — 집 퀴즈 · 혼자 확인에서 틀린 단어에 점을 찍고, 며칠 뒤 맞히면 지우는 단어장 표시법(/blog/home-english-word-quiz/와 겹치지 않게 표시 규칙 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
+- [ ] 다시 볼 단어에 점 찍기 · 지우기 (2026-12-19 건너뜀: /blog/review-previous-word-range/의 점 찍기 · 점 찍힌 단어 먼저 보기, /blog/irregular-past-tense-verbs/의 점 지우기, /blog/home-english-word-quiz/의 점 찍어 두기와 크게 겹침) — 집 퀴즈 · 혼자 확인에서 틀린 단어에 점을 찍고, 며칠 뒤 맞히면 지우는 단어장 표시법(/blog/home-english-word-quiz/와 겹치지 않게 표시 규칙 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
 - [ ] 형제 · 자매가 같이 하는 영단어 공부 — 학년이 다른 형제가 각자 범위에서 서로 묻는 법, 비교하지 않는 규칙(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
-- [ ] say · tell · speak · talk 나눠 보기 — 뒤에 사람이 바로 오는지, 말한 내용이 오는지로 고르는 짝 모음, 이야기 속 문장 위주(/blog/confusing-verb-pairs/와 겹치지 않게 '말하다' 동사 넷만, 규칙 과장 금지) [카테고리 basics]
+- [x] say · tell · speak · talk 나눠 보기 — 뒤에 사람이 바로 오는지, 말한 내용이 오는지로 고르는 짝 모음, 이야기 속 문장 위주(/blog/confusing-verb-pairs/와 겹치지 않게 '말하다' 동사 넷만, 규칙 과장 금지) [카테고리 basics] → /blog/say-tell-speak-talk/
 - [ ] look · see · watch, listen · hear 구분하기 — 일부러 보는지 · 저절로 보이는지를 장면으로 나누기(뜻 나열 금지, /blog/confusing-verb-pairs/와 겹치지 않게 감각 동사 위주, 사이트 출처 범위 안에서) [카테고리 basics]
 - [ ] 사전 발음 표시 읽는 법 — 사전에서 힘 주는 자리 표시(ˈ)와 품사별 발음 줄을 찾는 순서, 발음 기호를 다 몰라도 되는 범위(규칙 과장 금지, /blog/noun-verb-stress-words/와 겹치지 않게 사전 보기 위주) [카테고리 basics]
 - [ ] 같은 철자 다른 단어 — desert · dessert, quite · quiet처럼 글자 하나 · 순서로 갈리는 기본 어휘 짝을 소리와 함께 구분(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics]
@@ -99,3 +99,5 @@
 - [ ] 감정 형용사 뒤에 붙는 말 — proud of · worried about · surprised at처럼 이야기 속 인물의 감정 문장으로 모아 보기(/blog/words-with-partner-prepositions/와 겹치지 않게 감정 형용사만, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] 문장 속에서 이어지는 소리 — an apple · pick it up처럼 앞 단어 끝 자음이 뒤 모음에 붙는 자리를 이야기 문장으로 듣기(규칙 과장 금지, /blog/weak-sounds-in-sentences/와 겹치지 않게 이어 붙는 자리 위주) [카테고리 basics]
 - [ ] 문장에서 힘 주는 단어 찾아 읽기 — 이야기 한 문장에서 뜻을 실은 단어에 점을 찍고 그 단어만 이어 읽어 뜻 잡기(/blog/weak-sounds-in-sentences/와 겹치지 않게 내용어 고르기 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [ ] ask · answer · reply 뒤에 오는 말 — ask him · answer the question · reply to처럼 묻고 답하는 동사를 이야기 속 대화 문장으로 나누기(/blog/say-tell-speak-talk/와 겹치지 않게 묻고 답하기 동사만, 규칙 과장 금지) [카테고리 basics]
+- [ ] 따옴표 대화 문장 읽는 법 — "...," said Holmes.처럼 말한 사람이 뒤에 오는 이야기 속 대화 문장에서 누가 말했는지 찾기(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics]
