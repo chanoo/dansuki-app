@@ -39,6 +39,7 @@
 
 - [단숙이 블로그](https://dansuki.com/blog/) · RSS https://dansuki.com/blog/rss.xml
 <!-- blog:start (tool/register_articles.py가 다시 씀) -->
+- [look see watch 차이 · listen hear까지 장면으로](https://dansuki.com/blog/look-see-watch-listen-hear/): look · see · watch, listen · hear는 모두 보다 · 듣다로 외우기 쉬워요. 일부러 눈과 귀를 두는지, 저절로 보이고 들리는지로 나누는 법을 이야기 속 문장과 빈칸 연습으로 정리했어요.
 - [say tell speak talk 차이 · 뒤에 오는 말로 고르기](https://dansuki.com/blog/say-tell-speak-talk/): 모두 말하다로 외운 say · tell · speak · talk를 뒤에 사람이 바로 오는지, 한 말이 오는지로 나눠 봐요. 이야기 속 문장과 빈칸 연습으로 정리했어요.
 - [영어 약하게 발음되는 단어 · 문장 속 a, the, to 알아듣기](https://dansuki.com/blog/weak-sounds-in-sentences/): 문장 속에서 a · the · to · and · can은 짧고 약하게 들려요. 이야기 속 짧은 문장으로 약해지는 자리와 또렷해지는 자리를 나눠 보고, 받아 적기 · 따라 읽기로 알아듣는 연습을 정리했어요.
 - [영단어 함께 쓰는 말 · afraid of처럼 덩어리로 외우기](https://dansuki.com/blog/words-with-partner-prepositions/): afraid 뒤에는 of, wait 뒤에는 for. 단어 뒤에 늘 붙는 말을 이야기 속 문장으로 모아 보고, 숙어와 무엇이 다른지, 카드에 어떻게 적고 언제 다시 볼지 정리했어요.
