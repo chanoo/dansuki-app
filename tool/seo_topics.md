@@ -37,7 +37,7 @@
 - [x] 밀린 영단어 복습 정리하는 법 — 며칠 쉬고 돌아왔을 때 새 단어를 멈추고 하루 양만큼 나눠 정리하기(자책 덜기, /blog/high-school-words-per-day/#backlog를 넘어 실제 정리 예시 위주) [카테고리 daily] → /blog/catch-up-overdue-word-review/
 - [x] 내 하루 공부량 재는 법 — 사흘 동안 떠올리기 방식으로 몇 개를 하는지 세어 보고 새 단어 수를 거꾸로 정하기(시간 · 개수 숫자 지어내지 않기) [카테고리 daily] → /blog/measure-daily-word-study-amount/
 - [x] 늦게 떠오르는 단어, 외운 걸까 — 맞혔지만 한참 걸린 단어를 어떻게 다룰지(Perfetti 2007 범위 안에서, /blog/forgot-english-words-next-day/와 겹치지 않게 속도 확인 연습 위주) [카테고리 memorize] → /blog/slow-to-recall-english-words/ 에 합쳐 다룸(○△× 표시 · 속도 확인)
-- [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 · 12-06 · 12-11 · 12-14 · 12-17 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
+- [ ] 망각 곡선 숫자, 그대로 믿어도 될까 (2026-12-01 · 12-06 · 12-11 · 12-14 · 12-17 · 12-20 보류: 네트워크 제한으로 원문 확인 불가, 사이트 기존 출처에 에빙하우스 연구 없음 — 원문 확인 가능할 때 쓸 것) — 검색 상위 글에 흔한 '하루 뒤 67%' 같은 숫자를 단정하지 않고, 사람 · 내용마다 다르다는 점과 다시 보기의 의미(사이트 출처 범위 안에서, 새 숫자 만들지 않기) [카테고리 memorize]
 - [x] 품사가 바뀌면 뜻도 바뀌는 영단어 — book · face · point처럼 문장 속 자리로 뜻 고르기(문법 용어 최소화, /blog/memorize-multiple-meaning-words/와 겹치지 않게 자리 찾기 연습 위주) [카테고리 basics] → /blog/english-word-meaning-by-position/
 - [ ] 단어 시험 범위에 뜻이 여러 개일 때 (2026-12-02 건너뜀: /blog/memorize-multiple-meaning-words/ · /blog/english-word-meaning-by-position/ FAQ와 크게 겹치고 시험 범위 중심이 되기 쉬움 — 다룰 새 각도가 생기면 쓸 것) — 학교 단어 시험 준비를 뜻마다 카드로 나눠 날을 두고 보기(시험일 압박 없이, 평소 공부 습관 위주) [카테고리 daily]
 - [x] 같은 동사로 시작하는 숙어 나눠 보기 — look for · look after처럼 헷갈리는 짝을 문장 장면으로 구분(뜻 나열 금지, /blog/how-to-memorize-english-idioms/와 겹치지 않게 짝 비교 위주) [카테고리 basics] → /blog/same-verb-idiom-pairs/
@@ -82,9 +82,9 @@
 - [ ] 강세 자리로 알아듣는 두 부분 단어 (2026-12-18 건너뜀: /blog/loanword-english-pronunciation/에서 hotel · idea · piano 같은 두 부분 단어의 힘 자리를 이미 다룸) — hotel · idea · piano처럼 둘째 부분에 힘이 들어가는 기본 어휘를 더 모아 듣기 확인(/blog/loanword-english-pronunciation/와 겹치지 않게 외래어가 아닌 단어 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [x] 짧은 문장 속에서 줄어드는 소리 — Let's take the bus.처럼 문장에서 약해지는 a · the · to를 듣고 알아보기(사이트 출처 범위 안에서, 규칙 과장 금지) [카테고리 basics] → /blog/weak-sounds-in-sentences/
 - [ ] 다시 볼 단어에 점 찍기 · 지우기 (2026-12-19 건너뜀: /blog/review-previous-word-range/의 점 찍기 · 점 찍힌 단어 먼저 보기, /blog/irregular-past-tense-verbs/의 점 지우기, /blog/home-english-word-quiz/의 점 찍어 두기와 크게 겹침) — 집 퀴즈 · 혼자 확인에서 틀린 단어에 점을 찍고, 며칠 뒤 맞히면 지우는 단어장 표시법(/blog/home-english-word-quiz/와 겹치지 않게 표시 규칙 위주, 사이트 출처 범위 안에서) [카테고리 memorize]
-- [ ] 형제 · 자매가 같이 하는 영단어 공부 — 학년이 다른 형제가 각자 범위에서 서로 묻는 법, 비교하지 않는 규칙(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
+- [ ] 형제 · 자매가 같이 하는 영단어 공부 (2026-12-20 건너뜀: /blog/home-english-word-quiz/의 형제 · 자매끼리 다른 단어장으로 묻기 · 비교 FAQ와 크게 겹침) — 학년이 다른 형제가 각자 범위에서 서로 묻는 법, 비교하지 않는 규칙(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
 - [x] say · tell · speak · talk 나눠 보기 — 뒤에 사람이 바로 오는지, 말한 내용이 오는지로 고르는 짝 모음, 이야기 속 문장 위주(/blog/confusing-verb-pairs/와 겹치지 않게 '말하다' 동사 넷만, 규칙 과장 금지) [카테고리 basics] → /blog/say-tell-speak-talk/
-- [ ] look · see · watch, listen · hear 구분하기 — 일부러 보는지 · 저절로 보이는지를 장면으로 나누기(뜻 나열 금지, /blog/confusing-verb-pairs/와 겹치지 않게 감각 동사 위주, 사이트 출처 범위 안에서) [카테고리 basics]
+- [x] look · see · watch, listen · hear 구분하기 — 일부러 보는지 · 저절로 보이는지를 장면으로 나누기(뜻 나열 금지, /blog/confusing-verb-pairs/와 겹치지 않게 감각 동사 위주, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/look-see-watch-listen-hear/
 - [ ] 사전 발음 표시 읽는 법 — 사전에서 힘 주는 자리 표시(ˈ)와 품사별 발음 줄을 찾는 순서, 발음 기호를 다 몰라도 되는 범위(규칙 과장 금지, /blog/noun-verb-stress-words/와 겹치지 않게 사전 보기 위주) [카테고리 basics]
 - [ ] 같은 철자 다른 단어 — desert · dessert, quite · quiet처럼 글자 하나 · 순서로 갈리는 기본 어휘 짝을 소리와 함께 구분(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] 과거형 세 번째 모양 알아보기 — have gone · was taken처럼 이야기 속에서 만나는 세 번째 모양을 문장으로 묶어 보기(문법 용어 최소화, /blog/irregular-past-tense-verbs/와 겹치지 않게 have · was 뒤 모양 위주, 사이트 출처 범위 안에서) [카테고리 basics]
@@ -101,3 +101,5 @@
 - [ ] 문장에서 힘 주는 단어 찾아 읽기 — 이야기 한 문장에서 뜻을 실은 단어에 점을 찍고 그 단어만 이어 읽어 뜻 잡기(/blog/weak-sounds-in-sentences/와 겹치지 않게 내용어 고르기 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] ask · answer · reply 뒤에 오는 말 — ask him · answer the question · reply to처럼 묻고 답하는 동사를 이야기 속 대화 문장으로 나누기(/blog/say-tell-speak-talk/와 겹치지 않게 묻고 답하기 동사만, 규칙 과장 금지) [카테고리 basics]
 - [ ] 따옴표 대화 문장 읽는 법 — "...," said Holmes.처럼 말한 사람이 뒤에 오는 이야기 속 대화 문장에서 누가 말했는지 찾기(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics]
+- [ ] smell · taste · feel · sound + 모양 말 — It smells good · You look tired처럼 '~하게 느껴지다'로 쓰이는 감각 동사 뒤 모양을 이야기 문장으로 모아 보기(/blog/look-see-watch-listen-hear/와 겹치지 않게 '~처럼 보이다 · 들리다' 쪽 위주, 문법 용어 최소화) [카테고리 basics]
+- [ ] notice · glance · stare, 보는 방식 더하기 — 언뜻 보기 · 빤히 보기 · 알아차리기를 이야기 장면으로 나누기(/blog/look-see-watch-listen-hear/와 겹치지 않게 중학 이상 어휘 위주, 뜻 나열 금지) [카테고리 basics]
