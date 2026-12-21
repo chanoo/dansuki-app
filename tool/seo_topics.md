@@ -85,8 +85,8 @@
 - [ ] 형제 · 자매가 같이 하는 영단어 공부 (2026-12-20 건너뜀: /blog/home-english-word-quiz/의 형제 · 자매끼리 다른 단어장으로 묻기 · 비교 FAQ와 크게 겹침) — 학년이 다른 형제가 각자 범위에서 서로 묻는 법, 비교하지 않는 규칙(강요 금지, 사이트 출처 범위 안에서) [카테고리 parents]
 - [x] say · tell · speak · talk 나눠 보기 — 뒤에 사람이 바로 오는지, 말한 내용이 오는지로 고르는 짝 모음, 이야기 속 문장 위주(/blog/confusing-verb-pairs/와 겹치지 않게 '말하다' 동사 넷만, 규칙 과장 금지) [카테고리 basics] → /blog/say-tell-speak-talk/
 - [x] look · see · watch, listen · hear 구분하기 — 일부러 보는지 · 저절로 보이는지를 장면으로 나누기(뜻 나열 금지, /blog/confusing-verb-pairs/와 겹치지 않게 감각 동사 위주, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/look-see-watch-listen-hear/
-- [ ] 사전 발음 표시 읽는 법 — 사전에서 힘 주는 자리 표시(ˈ)와 품사별 발음 줄을 찾는 순서, 발음 기호를 다 몰라도 되는 범위(규칙 과장 금지, /blog/noun-verb-stress-words/와 겹치지 않게 사전 보기 위주) [카테고리 basics]
-- [ ] 같은 철자 다른 단어 — desert · dessert, quite · quiet처럼 글자 하나 · 순서로 갈리는 기본 어휘 짝을 소리와 함께 구분(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [ ] 사전 발음 표시 읽는 법 (2026-12-21 미룸: 네트워크 제한으로 사전 화면 · 표시 방식을 직접 확인할 수 없음 — 확인 가능할 때 쓸 것) — 사전에서 힘 주는 자리 표시(ˈ)와 품사별 발음 줄을 찾는 순서, 발음 기호를 다 몰라도 되는 범위(규칙 과장 금지, /blog/noun-verb-stress-words/와 겹치지 않게 사전 보기 위주) [카테고리 basics]
+- [x] 같은 철자 다른 단어 — desert · dessert, quite · quiet처럼 글자 하나 · 순서로 갈리는 기본 어휘 짝을 소리와 함께 구분(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/similar-spelling-word-pairs/
 - [ ] 과거형 세 번째 모양 알아보기 — have gone · was taken처럼 이야기 속에서 만나는 세 번째 모양을 문장으로 묶어 보기(문법 용어 최소화, /blog/irregular-past-tense-verbs/와 겹치지 않게 have · was 뒤 모양 위주, 사이트 출처 범위 안에서) [카테고리 basics]
 - [ ] 이야기 속 과거형 동사로 원래 모양 떠올리기 — 이야기 한 문단에서 동사에 밑줄 긋고 원래 모양을 적는 읽기 연습(/blog/irregular-past-tense-verbs/와 겹치지 않게 읽기 기록 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] 아이가 고른 이야기 속 장면 그려 말하기 — 영어로 읽은 장면을 우리말로 설명하며 인물 · 사건 순서 정리하기(시험처럼 만들지 않기, /blog/read-stories-with-child/와 겹치지 않게 아이 혼자 하는 줄거리 정리 위주) [카테고리 basics]
@@ -103,3 +103,5 @@
 - [ ] 따옴표 대화 문장 읽는 법 — "...," said Holmes.처럼 말한 사람이 뒤에 오는 이야기 속 대화 문장에서 누가 말했는지 찾기(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics]
 - [ ] smell · taste · feel · sound + 모양 말 — It smells good · You look tired처럼 '~하게 느껴지다'로 쓰이는 감각 동사 뒤 모양을 이야기 문장으로 모아 보기(/blog/look-see-watch-listen-hear/와 겹치지 않게 '~처럼 보이다 · 들리다' 쪽 위주, 문법 용어 최소화) [카테고리 basics]
 - [ ] notice · glance · stare, 보는 방식 더하기 — 언뜻 보기 · 빤히 보기 · 알아차리기를 이야기 장면으로 나누기(/blog/look-see-watch-listen-hear/와 겹치지 않게 중학 이상 어휘 위주, 뜻 나열 금지) [카테고리 basics]
+- [ ] 뜻이 비슷해 보이는 형용사 짝 — alive · live, asleep · sleeping처럼 명사 앞에 오는지 뒤에 오는지로 고르는 기본 어휘 짝을 이야기 속 문장으로 모아 보기(문법 용어 최소화, /blog/similar-spelling-word-pairs/와 겹치지 않게 자리 위주) [카테고리 basics]
+- [ ] 품사만 다른 단어 짝 — advice · advise, success · succeed처럼 철자 끝이 바뀌며 이름 · 동작이 갈리는 짝을 문장 자리로 나누기(/blog/similar-spelling-word-pairs/와 겹치지 않게 품사 짝만, 규칙 과장 금지) [카테고리 basics]
