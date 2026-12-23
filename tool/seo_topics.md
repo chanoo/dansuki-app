@@ -88,9 +88,9 @@
 - [ ] 사전 발음 표시 읽는 법 (2026-12-21 미룸: 네트워크 제한으로 사전 화면 · 표시 방식을 직접 확인할 수 없음 — 확인 가능할 때 쓸 것) — 사전에서 힘 주는 자리 표시(ˈ)와 품사별 발음 줄을 찾는 순서, 발음 기호를 다 몰라도 되는 범위(규칙 과장 금지, /blog/noun-verb-stress-words/와 겹치지 않게 사전 보기 위주) [카테고리 basics]
 - [x] 같은 철자 다른 단어 — desert · dessert, quite · quiet처럼 글자 하나 · 순서로 갈리는 기본 어휘 짝을 소리와 함께 구분(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/similar-spelling-word-pairs/
 - [x] 과거형 세 번째 모양 알아보기 — have gone · was taken처럼 이야기 속에서 만나는 세 번째 모양을 문장으로 묶어 보기(문법 용어 최소화, /blog/irregular-past-tense-verbs/와 겹치지 않게 have · was 뒤 모양 위주, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/past-participle-in-stories/
-- [ ] 이야기 속 과거형 동사로 원래 모양 떠올리기 — 이야기 한 문단에서 동사에 밑줄 긋고 원래 모양을 적는 읽기 연습(/blog/irregular-past-tense-verbs/와 겹치지 않게 읽기 기록 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
-- [ ] 아이가 고른 이야기 속 장면 그려 말하기 — 영어로 읽은 장면을 우리말로 설명하며 인물 · 사건 순서 정리하기(시험처럼 만들지 않기, /blog/read-stories-with-child/와 겹치지 않게 아이 혼자 하는 줄거리 정리 위주) [카테고리 basics]
-- [ ] 이야기 속 인물 이름 · 장소 표시하기 — 처음 읽는 이야기에서 고유 이름을 모르는 단어와 구분해 넘기는 법(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [ ] 이야기 속 과거형 동사로 원래 모양 떠올리기 (2026-12-23 건너뜀: /blog/irregular-past-tense-verbs/의 '이야기 속 문장에서 과거형 찾기'와 /blog/past-participle-in-stories/의 한 문단 연습 순서와 크게 겹침) — 이야기 한 문단에서 동사에 밑줄 긋고 원래 모양을 적는 읽기 연습(/blog/irregular-past-tense-verbs/와 겹치지 않게 읽기 기록 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [ ] 아이가 고른 이야기 속 장면 그려 말하기 (2026-12-23 건너뜀: /blog/read-stories-with-child/의 '읽은 뒤 무엇을 물어볼까요?' · /blog/start-reading-easy-stories/의 줄거리 한 줄로 말하기와 크게 겹침) — 영어로 읽은 장면을 우리말로 설명하며 인물 · 사건 순서 정리하기(시험처럼 만들지 않기, /blog/read-stories-with-child/와 겹치지 않게 아이 혼자 하는 줄거리 정리 위주) [카테고리 basics]
+- [x] 이야기 속 인물 이름 · 장소 표시하기 — 처음 읽는 이야기에서 고유 이름을 모르는 단어와 구분해 넘기는 법(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/proper-nouns-in-english-stories/
 - [ ] give · get 숙어 짝 장면으로 나누기 — give up · get up, give back · get back처럼 이야기 탭 문장으로 손 · 몸이 하는 일 나누기(/blog/take-put-idiom-pairs/와 겹치지 않게 give · get 문장 위주, 뜻 나열 금지) [카테고리 basics]
 - [ ] 입다 · 쓰다 · 신다가 모두 put on인 영단어 — wear와 put on 구분(입는 동작 · 입고 있는 상태), 이야기 속 문장으로 비교(규칙 과장 금지, 사이트 출처 범위 안에서) [카테고리 basics]
 - [ ] so that · in order to, '~하도록' 두 모양 — 이야기 속 목적 문장을 모아 결과(, so)와 목적(so that)을 구분하는 연습(문법 용어 최소화, /blog/and-but-so-or-sentences/와 겹치지 않게 목적 문장 위주) [카테고리 basics]
@@ -107,3 +107,5 @@
 - [ ] 품사만 다른 단어 짝 — advice · advise, success · succeed처럼 철자 끝이 바뀌며 이름 · 동작이 갈리는 짝을 문장 자리로 나누기(/blog/similar-spelling-word-pairs/와 겹치지 않게 품사 짝만, 규칙 과장 금지) [카테고리 basics]
 - [ ] 이야기 속 -ing 모양 두 가지 — were hanging처럼 be 뒤에서 '~하고 있었다'로 이어지는 모양과, 문장 앞 · 명사 뒤에 붙는 -ing를 이야기 문장으로 나누기(문법 용어 최소화, /blog/past-participle-in-stories/와 겹치지 않게 -ing 위주) [카테고리 basics]
 - [ ] 명사 앞 · 뒤에 붙는 세 번째 모양 — broken glass · a man called ...처럼 have · was 없이 이름을 꾸미는 세 번째 모양을 이야기 문장으로 모아 보기(/blog/past-participle-in-stories/와 겹치지 않게 꾸미는 자리 위주, 규칙 과장 금지) [카테고리 basics]
+- [ ] 이야기 속 대명사 he · she · they가 누구인지 찾기 — 앞 문장의 인물 이름으로 되짚어 가며 읽는 연습, 인물 메모와 잇기(/blog/proper-nouns-in-english-stories/와 겹치지 않게 대명사 위주, 문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics]
+- [ ] 이름 속 아는 단어 풀어 읽기 — Wicked Witch of the East · Emerald City처럼 기본 어휘로 된 인물 · 장소 이름을 이야기 속에서 모아 뜻 풀기(/blog/proper-nouns-in-english-stories/와 겹치지 않게 목록 · 풀이 위주, 규칙 과장 금지) [카테고리 basics]
