@@ -39,6 +39,7 @@
 
 - [단숙이 블로그](https://dansuki.com/blog/) · RSS https://dansuki.com/blog/rss.xml
 <!-- blog:start (tool/register_articles.py가 다시 씀) -->
+- [영어 이야기 속 인물 이름 · 장소, 모르는 단어와 나누기](https://dansuki.com/blog/proper-nouns-in-english-stories/): 영어 이야기를 읽다 Holmes · Baker Street · Kansas 같은 이름에서 멈추나요? 대문자와 앞뒤 말로 이름을 알아보고, 모르는 단어와 따로 표시해 넘기는 법을 정리했어요.
 - [과거분사 알아보기 · have gone, was taken 이야기 문장으로](https://dansuki.com/blog/past-participle-in-stories/): gone · taken 같은 동사의 세 번째 모양(과거분사)을 이야기 속 문장으로 알아봐요. have · had 뒤와 was · were 뒤에서 뜻이 어떻게 달라지는지, 원래 모양을 떠올리는 연습 순서까지 정리했어요.
 - [철자 비슷한 영단어 · quiet quite, desert dessert 구분](https://dansuki.com/blog/similar-spelling-word-pairs/): quiet · quite, desert · dessert, lose · loose처럼 철자가 닮은 기본 어휘 짝을 다른 자리 · 소리 · 이야기 속 문장으로 나눠 보고, 가리고 떠올리는 연습 순서를 정리했어요.
 - [look see watch 차이 · listen hear까지 장면으로](https://dansuki.com/blog/look-see-watch-listen-hear/): look · see · watch, listen · hear는 모두 보다 · 듣다로 외우기 쉬워요. 일부러 눈과 귀를 두는지, 저절로 보이고 들리는지로 나누는 법을 이야기 속 문장과 빈칸 연습으로 정리했어요.
