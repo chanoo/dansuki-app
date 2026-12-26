@@ -93,7 +93,7 @@
 - [x] 이야기 속 인물 이름 · 장소 표시하기 — 처음 읽는 이야기에서 고유 이름을 모르는 단어와 구분해 넘기는 법(사이트 출처 범위 안에서, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/proper-nouns-in-english-stories/
 - [x] give · get 숙어 짝 장면으로 나누기 — give up · get up, give back · get back처럼 이야기 탭 문장으로 손 · 몸이 하는 일 나누기(/blog/take-put-idiom-pairs/와 겹치지 않게 give · get 문장 위주, 뜻 나열 금지) [카테고리 basics] → /blog/give-get-idiom-pairs/
 - [x] 입다 · 쓰다 · 신다가 모두 put on인 영단어 — wear와 put on 구분(입는 동작 · 입고 있는 상태), 이야기 속 문장으로 비교(규칙 과장 금지, 사이트 출처 범위 안에서) [카테고리 basics] → /blog/wear-and-put-on/
-- [ ] so that · in order to, '~하도록' 두 모양 — 이야기 속 목적 문장을 모아 결과(, so)와 목적(so that)을 구분하는 연습(문법 용어 최소화, /blog/and-but-so-or-sentences/와 겹치지 않게 목적 문장 위주) [카테고리 basics]
+- [x] so that · in order to, '~하도록' 두 모양 — 결과 · 목적 구분은 /blog/and-but-so-or-sentences/#so에서 다뤄, 목적의 to를 want to · have to · 이름 뒤 to와 가르는 법과 so that 쓰는 자리 위주로 씀 [카테고리 basics] → /blog/purpose-to-so-that/
 - [ ] 명령문 뒤 and · or — Hurry up, and you'll catch it. / Hurry up, or you'll miss it.처럼 약속과 경고를 가르는 문장 짝(규칙 과장 금지, 이야기 · 단어 페이지 예문 위주) [카테고리 basics]
 - [ ] 붙는 말이 없는 동사 — discuss · enter · marry처럼 우리말 조사 때문에 뒤에 말을 잘못 넣기 쉬운 기본 동사를 이야기 속 문장으로 모아 보기(규칙 과장 금지, /blog/words-with-partner-prepositions/와 겹치지 않게 '붙지 않는' 쪽 위주) [카테고리 basics]
 - [ ] 감정 형용사 뒤에 붙는 말 — proud of · worried about · surprised at처럼 이야기 속 인물의 감정 문장으로 모아 보기(/blog/words-with-partner-prepositions/와 겹치지 않게 감정 형용사만, 효과 숫자 지어내지 않기) [카테고리 basics]
@@ -113,3 +113,5 @@
 - [ ] get away · get rid of · get over, 벗어나는 get 숙어 — 도망치기 · 없애기 · 이겨 내기를 이야기 장면으로 나누기(/blog/give-get-idiom-pairs/와 겹치지 않게 '벗어나다' 쪽 위주, 규칙 과장 금지) [카테고리 basics]
 - [ ] carry · bring · take, 가지고 가는 방향 나누기 — 들고 다니는 모습(carry)과 이쪽 · 저쪽으로 옮기는 동작(bring · take)을 이야기 장면으로 비교(/blog/wear-and-put-on/의 동작 · 모습 구분을 잇되 겹치지 않게 방향 위주, 규칙 과장 금지) [카테고리 basics]
 - [ ] have on · be dressed in, '입고 있다' 다른 모양 — wear 말고 차림을 그리는 모양을 이야기 문장으로 모아 보기(/blog/wear-and-put-on/와 겹치지 않게 모양 모음 위주, 사이트 출처 범위 안에서) [카테고리 basics]
+- [ ] too ~ to · enough to, 정도를 말하는 to — too tired to walk · old enough to go처럼 이야기 속 문장에서 '너무 ~해서 못 한다' · '~할 만큼'을 나누기(/blog/purpose-to-so-that/와 겹치지 않게 정도 표현 위주, 문법 용어 최소화) [카테고리 basics]
+- [ ] 이름 뒤에 붙는 to — a place to build · nothing to do처럼 '~할 무엇'을 이야기 문장으로 모아 보기(/blog/purpose-to-so-that/의 한 줄 언급을 넘어 예문 모음 위주, 규칙 과장 금지) [카테고리 basics]
