@@ -39,6 +39,7 @@
 
 - [단숙이 블로그](https://dansuki.com/blog/) · RSS https://dansuki.com/blog/rss.xml
 <!-- blog:start (tool/register_articles.py가 다시 씀) -->
+- [감정 형용사 전치사 · proud of, sorry for 붙는 말](https://dansuki.com/blog/emotion-adjectives-prepositions/): proud of, ashamed of, sorry for, angry with처럼 감정 형용사 뒤에 붙는 말을 이야기 속 인물의 감정 문장으로 모아 보고, 사람 · 일 · 할 일에 따라 달라지는 모양과 카드 연습법을 정리했어요.
 - [전치사 없는 동사 · discuss, enter, marry 바로 쓰기](https://dansuki.com/blog/verbs-without-prepositions/): discuss about, marry with처럼 쓰고 싶어지는 건 우리말 조사 때문이에요. 뒤에 붙는 말 없이 바로 쓰는 기본 동사를 이야기 속 문장으로 모으고, 명사가 되면 달라지는 점과 카드 연습까지 정리했어요.
 - [명령문 and · or 뜻 · 약속과 경고 문장 나누기](https://dansuki.com/blog/imperative-and-or-sentences/): 명령문, and는 "~하면 …할 거야", 명령문, or는 "~해, 안 그러면 …"이에요. 이야기 속 문장으로 약속과 경고를 나누고, 조건이 아닌 and · or도 함께 가려 봐요.
 - [in order to so that 차이 · ~하려고 to 세 모양](https://dansuki.com/blog/purpose-to-so-that/): 영어로 ~하려고는 to + 동사, in order to, so that + 문장 세 모양으로 써요. want to처럼 목적이 아닌 to와 가르는 법, so that 뒤 could · would 단서를 이야기 속 문장으로 정리했어요.
