@@ -96,7 +96,7 @@
 - [x] so that · in order to, '~하도록' 두 모양 — 결과 · 목적 구분은 /blog/and-but-so-or-sentences/#so에서 다뤄, 목적의 to를 want to · have to · 이름 뒤 to와 가르는 법과 so that 쓰는 자리 위주로 씀 [카테고리 basics] → /blog/purpose-to-so-that/
 - [x] 명령문 뒤 and · or — Hurry up, and you'll catch it. / Hurry up, or you'll miss it.처럼 약속과 경고를 가르는 문장 짝(규칙 과장 금지, 이야기 · 단어 페이지 예문 위주) [카테고리 basics] → /blog/imperative-and-or-sentences/
 - [x] 붙는 말이 없는 동사 — discuss · enter · marry처럼 우리말 조사 때문에 뒤에 말을 잘못 넣기 쉬운 기본 동사를 이야기 속 문장으로 모아 보기(규칙 과장 금지, /blog/words-with-partner-prepositions/와 겹치지 않게 '붙지 않는' 쪽 위주) [카테고리 basics] → /blog/verbs-without-prepositions/
-- [ ] 감정 형용사 뒤에 붙는 말 — proud of · worried about · surprised at처럼 이야기 속 인물의 감정 문장으로 모아 보기(/blog/words-with-partner-prepositions/와 겹치지 않게 감정 형용사만, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [x] 감정 형용사 뒤에 붙는 말 — proud of · worried about · surprised at처럼 이야기 속 인물의 감정 문장으로 모아 보기(/blog/words-with-partner-prepositions/와 겹치지 않게 감정 형용사만, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/emotion-adjectives-prepositions/
 - [ ] 문장 속에서 이어지는 소리 — an apple · pick it up처럼 앞 단어 끝 자음이 뒤 모음에 붙는 자리를 이야기 문장으로 듣기(규칙 과장 금지, /blog/weak-sounds-in-sentences/와 겹치지 않게 이어 붙는 자리 위주) [카테고리 basics]
 - [ ] 문장에서 힘 주는 단어 찾아 읽기 — 이야기 한 문장에서 뜻을 실은 단어에 점을 찍고 그 단어만 이어 읽어 뜻 잡기(/blog/weak-sounds-in-sentences/와 겹치지 않게 내용어 고르기 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
 - [ ] ask · answer · reply 뒤에 오는 말 — ask him · answer the question · reply to처럼 묻고 답하는 동사를 이야기 속 대화 문장으로 나누기(/blog/say-tell-speak-talk/와 겹치지 않게 묻고 답하기 동사만, 규칙 과장 금지) [카테고리 basics]
@@ -119,3 +119,5 @@
 - [ ] Let's · Let me, 함께 하자 · 내가 할게 — 이야기 속 대화에서 Let's go · Let me hunt here처럼 제안과 부탁을 나누기(/blog/imperative-and-or-sentences/와 겹치지 않게 let 모양 위주, 규칙 과장 금지) [카테고리 basics]
 - [ ] arrive at · get to · reach, '도착하다' 세 모양 — 뒤에 at · in · to가 붙는지, 바로 오는지를 이야기 속 문장으로 비교(/blog/verbs-without-prepositions/의 FAQ 한 줄을 넘어 도착 동사만, 규칙 과장 금지) [카테고리 basics]
 - [ ] 동사와 명사에서 붙는 말이 달라지는 짝 — discuss · discussion about, visit · a visit to처럼 같은 단어가 이름이 되면 붙는 말이 생기는 짝을 문장으로 모아 보기(/blog/verbs-without-prepositions/와 겹치지 않게 명사 쪽 예문 위주) [카테고리 basics]
+- [ ] so ~ that, 너무 ~해서 …했다 — He was so happy that he hugged everyone처럼 감정 · 상태 뒤에 결과가 이어지는 이야기 문장 모아 보기(/blog/emotion-adjectives-prepositions/와 겹치지 않게 결과 문장 위주, 문법 용어 최소화) [카테고리 basics]
+- [ ] -ed · -ing 감정 단어 짝 — surprised · surprising, excited · exciting처럼 느끼는 사람과 느끼게 하는 일을 이야기 문장으로 나누기(규칙 과장 금지, 단어 페이지 문장 위주) [카테고리 basics]
