@@ -97,11 +97,11 @@
 - [x] 명령문 뒤 and · or — Hurry up, and you'll catch it. / Hurry up, or you'll miss it.처럼 약속과 경고를 가르는 문장 짝(규칙 과장 금지, 이야기 · 단어 페이지 예문 위주) [카테고리 basics] → /blog/imperative-and-or-sentences/
 - [x] 붙는 말이 없는 동사 — discuss · enter · marry처럼 우리말 조사 때문에 뒤에 말을 잘못 넣기 쉬운 기본 동사를 이야기 속 문장으로 모아 보기(규칙 과장 금지, /blog/words-with-partner-prepositions/와 겹치지 않게 '붙지 않는' 쪽 위주) [카테고리 basics] → /blog/verbs-without-prepositions/
 - [x] 감정 형용사 뒤에 붙는 말 — proud of · worried about · surprised at처럼 이야기 속 인물의 감정 문장으로 모아 보기(/blog/words-with-partner-prepositions/와 겹치지 않게 감정 형용사만, 효과 숫자 지어내지 않기) [카테고리 basics] → /blog/emotion-adjectives-prepositions/
-- [ ] 문장 속에서 이어지는 소리 — an apple · pick it up처럼 앞 단어 끝 자음이 뒤 모음에 붙는 자리를 이야기 문장으로 듣기(규칙 과장 금지, /blog/weak-sounds-in-sentences/와 겹치지 않게 이어 붙는 자리 위주) [카테고리 basics]
-- [ ] 문장에서 힘 주는 단어 찾아 읽기 — 이야기 한 문장에서 뜻을 실은 단어에 점을 찍고 그 단어만 이어 읽어 뜻 잡기(/blog/weak-sounds-in-sentences/와 겹치지 않게 내용어 고르기 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
-- [ ] ask · answer · reply 뒤에 오는 말 — ask him · answer the question · reply to처럼 묻고 답하는 동사를 이야기 속 대화 문장으로 나누기(/blog/say-tell-speak-talk/와 겹치지 않게 묻고 답하기 동사만, 규칙 과장 금지) [카테고리 basics]
-- [ ] 따옴표 대화 문장 읽는 법 — "...," said Holmes.처럼 말한 사람이 뒤에 오는 이야기 속 대화 문장에서 누가 말했는지 찾기(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics]
-- [ ] smell · taste · feel · sound + 모양 말 — It smells good · You look tired처럼 '~하게 느껴지다'로 쓰이는 감각 동사 뒤 모양을 이야기 문장으로 모아 보기(/blog/look-see-watch-listen-hear/와 겹치지 않게 '~처럼 보이다 · 들리다' 쪽 위주, 문법 용어 최소화) [카테고리 basics]
+- [ ] 문장 속에서 이어지는 소리 (2026-12-30 건너뜀: /blog/weak-sounds-in-sentences/에서 작은 단어가 앞 단어 끝에 붙어 한 덩어리로 들리는 자리와 듣기 연습 순서를 이미 다룸) — an apple · pick it up처럼 앞 단어 끝 자음이 뒤 모음에 붙는 자리를 이야기 문장으로 듣기(규칙 과장 금지, /blog/weak-sounds-in-sentences/와 겹치지 않게 이어 붙는 자리 위주) [카테고리 basics]
+- [ ] 문장에서 힘 주는 단어 찾아 읽기 (2026-12-30 건너뜀: /blog/weak-sounds-in-sentences/의 '힘이 들어가는 단어만 들려도 뜻은 대부분 잡혀요' · 들린 단어만 적기 연습과 크게 겹침) — 이야기 한 문장에서 뜻을 실은 단어에 점을 찍고 그 단어만 이어 읽어 뜻 잡기(/blog/weak-sounds-in-sentences/와 겹치지 않게 내용어 고르기 위주, 효과 숫자 지어내지 않기) [카테고리 basics]
+- [ ] ask · answer · reply 뒤에 오는 말 (2026-12-30 건너뜀: answer the question은 /blog/verbs-without-prepositions/의 표 · FAQ에서 이미 다뤄, answer · reply to 대비가 핵심이 되면 크게 겹침 — ask 모양(ask him · ask for · ask about) 위주로 바꾸면 쓸 것) — ask him · answer the question · reply to처럼 묻고 답하는 동사를 이야기 속 대화 문장으로 나누기(/blog/say-tell-speak-talk/와 겹치지 않게 묻고 답하기 동사만, 규칙 과장 금지) [카테고리 basics]
+- [ ] 따옴표 대화 문장 읽는 법 (2026-12-30 건너뜀: /blog/say-tell-speak-talk/의 said Holmes · said Dorothy 문장과 /blog/proper-nouns-in-english-stories/의 따옴표 속 대문자 설명과 크게 겹침) — "...," said Holmes.처럼 말한 사람이 뒤에 오는 이야기 속 대화 문장에서 누가 말했는지 찾기(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics]
+- [x] smell · taste · feel · sound + 모양 말 — It smells good · You look tired처럼 '~하게 느껴지다'로 쓰이는 감각 동사 뒤 모양을 이야기 문장으로 모아 보기(/blog/look-see-watch-listen-hear/와 겹치지 않게 '~처럼 보이다 · 들리다' 쪽 위주, 문법 용어 최소화) [카테고리 basics] → /blog/sense-verbs-with-adjectives/
 - [ ] notice · glance · stare, 보는 방식 더하기 — 언뜻 보기 · 빤히 보기 · 알아차리기를 이야기 장면으로 나누기(/blog/look-see-watch-listen-hear/와 겹치지 않게 중학 이상 어휘 위주, 뜻 나열 금지) [카테고리 basics]
 - [ ] 뜻이 비슷해 보이는 형용사 짝 — alive · live, asleep · sleeping처럼 명사 앞에 오는지 뒤에 오는지로 고르는 기본 어휘 짝을 이야기 속 문장으로 모아 보기(문법 용어 최소화, /blog/similar-spelling-word-pairs/와 겹치지 않게 자리 위주) [카테고리 basics]
 - [ ] 품사만 다른 단어 짝 — advice · advise, success · succeed처럼 철자 끝이 바뀌며 이름 · 동작이 갈리는 짝을 문장 자리로 나누기(/blog/similar-spelling-word-pairs/와 겹치지 않게 품사 짝만, 규칙 과장 금지) [카테고리 basics]
@@ -121,3 +121,6 @@
 - [ ] 동사와 명사에서 붙는 말이 달라지는 짝 — discuss · discussion about, visit · a visit to처럼 같은 단어가 이름이 되면 붙는 말이 생기는 짝을 문장으로 모아 보기(/blog/verbs-without-prepositions/와 겹치지 않게 명사 쪽 예문 위주) [카테고리 basics]
 - [ ] so ~ that, 너무 ~해서 …했다 — He was so happy that he hugged everyone처럼 감정 · 상태 뒤에 결과가 이어지는 이야기 문장 모아 보기(/blog/emotion-adjectives-prepositions/와 겹치지 않게 결과 문장 위주, 문법 용어 최소화) [카테고리 basics]
 - [ ] -ed · -ing 감정 단어 짝 — surprised · surprising, excited · exciting처럼 느끼는 사람과 느끼게 하는 일을 이야기 문장으로 나누기(규칙 과장 금지, 단어 페이지 문장 위주) [카테고리 basics]
+- [ ] appear · seem 뒤 to be와 that 문장 — He seemed to have measured every step, It seems that ...처럼 '~인 것 같다'의 세 모양을 이야기 문장으로 나누기(/blog/sense-verbs-with-adjectives/와 겹치지 않게 to · that 쪽 위주, 문법 용어 최소화) [카테고리 basics]
+- [ ] look like · look as if, 닮음과 짐작 — look like + 이름과 as if + 문장을 이야기 장면으로 비교(/blog/sense-verbs-with-adjectives/의 like 절을 넘어 as if 위주, 규칙 과장 금지) [카테고리 basics]
+- [ ] 얼굴색 · 날씨가 바뀌는 turn · go · grow — turned white · went red · grew dark처럼 색과 빛이 변하는 장면 문장 모음(/blog/sense-verbs-with-adjectives/와 겹치지 않게 색 · 빛 단어 위주, 뜻 나열 금지) [카테고리 basics]
