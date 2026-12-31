@@ -39,6 +39,7 @@
 
 - [단숙이 블로그](https://dansuki.com/blog/) · RSS https://dansuki.com/blog/rss.xml
 <!-- blog:start (tool/register_articles.py가 다시 씀) -->
+- [glance stare 차이 · gaze, notice까지 장면으로](https://dansuki.com/blog/glance-stare-notice/): glance는 흘끗, stare와 gaze는 오래, notice는 알아차림이에요. 이야기 속 문장으로 보는 시간과 눈길의 느낌을 나누고, 뒤에 붙는 at · that과 빈칸 카드 연습까지 정리했어요.
 - [감각동사 형용사 · look happy, feel heavy 뒤에 오는 말](https://dansuki.com/blog/sense-verbs-with-adjectives/): 감각동사 look · feel · sound · smell · taste 뒤에는 -ly 대신 모양 말(형용사)이 와요. 이야기 속 문장으로 like가 붙는 자리, become · turn처럼 ~해지는 동사까지 정리했어요.
 - [감정 형용사 전치사 · proud of, sorry for 붙는 말](https://dansuki.com/blog/emotion-adjectives-prepositions/): proud of, ashamed of, sorry for, angry with처럼 감정 형용사 뒤에 붙는 말을 이야기 속 인물의 감정 문장으로 모아 보고, 사람 · 일 · 할 일에 따라 달라지는 모양과 카드 연습법을 정리했어요.
 - [전치사 없는 동사 · discuss, enter, marry 바로 쓰기](https://dansuki.com/blog/verbs-without-prepositions/): discuss about, marry with처럼 쓰고 싶어지는 건 우리말 조사 때문이에요. 뒤에 붙는 말 없이 바로 쓰는 기본 동사를 이야기 속 문장으로 모으고, 명사가 되면 달라지는 점과 카드 연습까지 정리했어요.
