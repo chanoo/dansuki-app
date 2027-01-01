@@ -103,7 +103,7 @@
 - [ ] 따옴표 대화 문장 읽는 법 (2026-12-30 건너뜀: /blog/say-tell-speak-talk/의 said Holmes · said Dorothy 문장과 /blog/proper-nouns-in-english-stories/의 따옴표 속 대문자 설명과 크게 겹침) — "...," said Holmes.처럼 말한 사람이 뒤에 오는 이야기 속 대화 문장에서 누가 말했는지 찾기(문법 용어 최소화, 사이트 출처 범위 안에서) [카테고리 basics]
 - [x] smell · taste · feel · sound + 모양 말 — It smells good · You look tired처럼 '~하게 느껴지다'로 쓰이는 감각 동사 뒤 모양을 이야기 문장으로 모아 보기(/blog/look-see-watch-listen-hear/와 겹치지 않게 '~처럼 보이다 · 들리다' 쪽 위주, 문법 용어 최소화) [카테고리 basics] → /blog/sense-verbs-with-adjectives/
 - [x] notice · glance · stare, 보는 방식 더하기 — 언뜻 보기 · 빤히 보기 · 알아차리기를 이야기 장면으로 나누기(/blog/look-see-watch-listen-hear/와 겹치지 않게 중학 이상 어휘 위주, 뜻 나열 금지) [카테고리 basics] → /blog/glance-stare-notice/
-- [ ] 뜻이 비슷해 보이는 형용사 짝 — alive · live, asleep · sleeping처럼 명사 앞에 오는지 뒤에 오는지로 고르는 기본 어휘 짝을 이야기 속 문장으로 모아 보기(문법 용어 최소화, /blog/similar-spelling-word-pairs/와 겹치지 않게 자리 위주) [카테고리 basics]
+- [x] 뜻이 비슷해 보이는 형용사 짝 — alive · live, asleep · sleeping처럼 명사 앞에 오는지 뒤에 오는지로 고르는 기본 어휘 짝을 이야기 속 문장으로 모아 보기(문법 용어 최소화, /blog/similar-spelling-word-pairs/와 겹치지 않게 자리 위주) [카테고리 basics] → /blog/alive-asleep-adjective-position/
 - [ ] 품사만 다른 단어 짝 — advice · advise, success · succeed처럼 철자 끝이 바뀌며 이름 · 동작이 갈리는 짝을 문장 자리로 나누기(/blog/similar-spelling-word-pairs/와 겹치지 않게 품사 짝만, 규칙 과장 금지) [카테고리 basics]
 - [ ] 이야기 속 -ing 모양 두 가지 — were hanging처럼 be 뒤에서 '~하고 있었다'로 이어지는 모양과, 문장 앞 · 명사 뒤에 붙는 -ing를 이야기 문장으로 나누기(문법 용어 최소화, /blog/past-participle-in-stories/와 겹치지 않게 -ing 위주) [카테고리 basics]
 - [ ] 명사 앞 · 뒤에 붙는 세 번째 모양 — broken glass · a man called ...처럼 have · was 없이 이름을 꾸미는 세 번째 모양을 이야기 문장으로 모아 보기(/blog/past-participle-in-stories/와 겹치지 않게 꾸미는 자리 위주, 규칙 과장 금지) [카테고리 basics]
@@ -126,3 +126,5 @@
 - [ ] 얼굴색 · 날씨가 바뀌는 turn · go · grow — turned white · went red · grew dark처럼 색과 빛이 변하는 장면 문장 모음(/blog/sense-verbs-with-adjectives/와 겹치지 않게 색 · 빛 단어 위주, 뜻 나열 금지) [카테고리 basics]
 - [ ] spot · recognize, '알아보다' 두 모양 — 멀리서 찾아내기(spot)와 전에 본 것을 알아보기(recognize)를 이야기 장면으로 나누기(/blog/glance-stare-notice/와 겹치지 않게 '알아보다' 쪽 위주, 단어 페이지 문장 범위 안에서) [카테고리 basics]
 - [ ] ignore · overlook, 못 본 척과 놓침 — 일부러 무시하기와 모르고 지나치기를 이야기 문장으로 비교(/blog/glance-stare-notice/의 notice 반대말 언급을 넘어, 규칙 과장 금지) [카테고리 basics]
+- [ ] fall asleep · go to sleep · wake up, 잠드는 순간과 잠자리에 드는 동작 — Weena soon fell asleep처럼 잠이 드는 순간과 잠자리에 드는 동작을 이야기 장면으로 나누기(/blog/alive-asleep-adjective-position/와 겹치지 않게 동사 덩어리 위주, 단어 페이지 문장 범위 안에서) [카테고리 basics]
+- [ ] alone · lonely, 혼자와 외로움 — 상태(alone)와 마음(lonely)을 이야기 문장으로 비교(/blog/alive-asleep-adjective-position/ FAQ 한 줄을 넘어, 단어 페이지 문장이 생기면 쓸 것, 규칙 과장 금지) [카테고리 basics]
